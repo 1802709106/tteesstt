@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-02",
+  "quote": "「Once worth over $1B, bankrupt Character.AI is pois」等AI 48条、动漫 10条、游戏 35条——每日精选资讯速览。",
+  "sections": [
+    {
+      "key": "ai",
+      "icon": "🤖",
+      "label": "AI 前沿",
+      "summary": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder、SpaceX wants t…",
+      "items": [
+        {
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        },
+        {
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+        },
+        {
+          "title": "Meta’s Muse Charm is officially on sale",
+          "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+        },
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+          "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+        },
+        {
+          "title": "Google expands its tools for publishers as search traffic dries up",
+          "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+        },
+        {
+          "title": "Huang defends China chip strategy, denies national security violations",
+          "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        },
+        {
+          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+          "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+        },
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+          "source": "TechCrunch",
+          "date": "12-01",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+        }
+      ]
+    },
+    {
+      "key": "anime",
+      "icon": "🎬",
+      "label": "动漫",
+      "summary": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027、'Marriagetoxin 2nd Season' Reveals Additional Ca…",
+      "items": [
+        {
+          "title": "30th 'Meitantei Conan' Movie 'Futari no Sherlock' Announced for 2027",
+          "summary": "The official movie website of the Meitantei Conan (Detective Conan) anime series announced Wednesday that the 30th movie, Futari no Sherlock (The Two Great Detectives) will open in theaters on April 1",
+          "source": "MyAnimeList",
+          "date": "12-01",
+          "url": "https://myanimelist.net/news/75006571?_location=rss"
+        },
+        {
+          "title": "'Marriagetoxin 2nd Season' Reveals Additional Cast, Theme Songs, First Promo",
+          "summary": "The official website for the television anime adaptation of Joumyaku and Mizuki Yoda&#039;s Marriagetoxin manga revealed additional cast, the theme songs, and first promotional video for the second se",
+          "source": "MyAnimeList",
+          "date": "12-01",
+          "url": "https://myanimelist.net/news/75006385?_location=rss"
+        },
+        {
+          "title": "Web Manga 'Eikyuu Shimei Onegaishimasu!' Gets TV Anime in 2027",
+          "summary": "Distribution company Toei Video announced a television anime adaptation of Sato Kanae&#039;s Eikyuu Shimei Onegaishimasu! (Make It an Eternity) web manga on Tuesday, revealing a commemorative illustra",
+          "source": "MyAnimeList",
+          "date": "12-01",
+          "url": "https://myanimelist.net/news/75005357?_location=rss"
+        },
+        {
+          "title": "'One Punch Man Season 3 Part 2' Reveals Additional Cast, Theme Songs, Second Promo",
+          "summary": "The official website of the television anime adaptation of ONE and Yusuke Murata&#039;s One Punch-Man (One-Punch Man) manga revealed additional cast pair, theme songs, a key visual (pictured), and the",
+          "source": "MyAnimeList",
+          "date": "12-01",
+          "url": "https://myanimelist.net/news/75005332?_location=rss"
+        },
+        {
+          "title": "Manga 'Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashisugiru\" to Omotteiru' Gets TV Anime",
+          "summary": "An official website opened for a television anime adaptation of Ichi Yamura&#039;s Koe ga Dasenai Shoujo wa &quot;Kanojo ga Yasashisugiru&quot; to Omotteiru (A Girl Who Can&#039;t Speak Thinks &quot;S",
+          "source": "MyAnimeList",
+          "date": "12-01",
+          "url": "https://myanimelist.net/news/75005193?_location=rss"
+        },
+        {
+          "title": "'Gegege no Kitarou' 5th Season Gets Sequel Short in Fall 2027",
+          "summary": "Toei Animation announced during the GeGeGe Ki 2026 event on Monday that a new sequel short anime to Season 5, titled Kaette Kita GeGeGe no Kitarou: Hyakuichi Monogatari (GeGeGe no Kitaro Returns: The ",
+          "source": "MyAnimeList",
+          "date": "11-30",
+          "url": "https://myanimelist.net/news/75002000?_location=rss"
+        },
+        {
+          "title": "Manga '30-sai made Doutei dato Mahoutsukai ni Nareru Rashii' Concludes with 17th Volume",
+          "summary": "The official X account for author Yuu Toyota announced on Monday that the 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii (Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!) manga w",
+          "source": "MyAnimeList",
+          "date": "11-30",
+          "url": "https://myanimelist.net/news/75001506?_location=rss"
+        },
+        {
+          "title": "'Bai Ri Cheng Wang' Reveals Japanese Dub Cast, Main Staff, Teaser Promo for Winter 2027",
+          "summary": "Television broadcast company Fuji TV opened an official website for the Chinese original web anime titled Bai Ri Cheng Wang (Crowned in a Hundred Days) on Monday, revealing the Japanese dub cast, main",
+          "source": "MyAnimeList",
+          "date": "11-30",
+          "url": "https://myanimelist.net/news/75001330?_location=rss"
+        },
+        {
+          "title": "Visual Novel 'Umineko no Naku Koro ni' Gets New Anime",
+          "summary": "The 07th Expansion official fan meeting, Birthday of the Golden Witch event announced a new anime for Ryukishi07&#039;s Umineko no Naku Koro ni (Umineko: When They Cry) visual novel on Sunday, reveali",
+          "source": "MyAnimeList",
+          "date": "11-29",
+          "url": "https://myanimelist.net/news/74996463?_location=rss"
+        },
+        {
+          "title": "'Boukyaku Battery 2nd Season' Reveals Additional Cast, New Staff, Teaser Promo for Spring 2027",
+          "summary": "The Boukyaku Battery special event &quot;Boukyaku Festa 2026&quot; Night Game revealed additional cast, new staff, and a teaser promotional video for the second season on Sunday. The anime series adap",
+          "source": "MyAnimeList",
+          "date": "11-29",
+          "url": "https://myanimelist.net/news/74996342?_location=rss"
+        }
+      ]
+    },
+    {
+      "key": "game",
+      "icon": "🎮",
+      "label": "游戏",
+      "summary": "Now Available on Steam - Domino VR、Team Fortress 2 Update Released、Now Available on Steam - Angels Fall First, 10% off!",
+      "items": [
+        {
+          "title": "Now Available on Steam - Domino VR",
+          "summary": "Domino VR is Now Available on Steam!Build domino chains as big and silly as you like, then give them a push. Domino VR is a VR physics sandbox with real-scale dominoes, contraptions, 24 puzzle levels,",
+          "source": "Steam",
+          "date": "11-04",
+          "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "Team Fortress 2 Update Released",
+          "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:Added 'No Grenades' style for the General's Greatco",
+          "source": "Steam",
+          "date": "10-12",
+          "url": "https://store.steampowered.com/news/285796/"
+        },
+        {
+          "title": "Now Available on Steam - Angels Fall First, 10% off!",
+          "summary": "Angels Fall First is Now Available on Steam and is 10% off!*From commanding the battle standing on the bridge of your flagship all the way down to tactical infantry firefights - AFF brings together al",
+          "source": "Steam",
+          "date": "07-11",
+          "url": "https://store.steampowered.com/news/275791/"
+        },
+        {
+          "title": "Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More",
+          "summary": "One last month of 2026 brings two more waves of Xbox Game Pass titles to close out the year. Subscribers can once again look forward to some new arrivals in the Xbox Game Pass library, ranging from gr",
+          "source": "GameSpot",
+          "date": "11-27",
+          "url": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/"
+        },
+        {
+          "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
+          "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could get even bigger over time. But the biggest ",
+          "source": "GameSpot",
+          "date": "12-01",
+          "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/"
+        },
+        {
+          "title": "Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead – Report",
+          "summary": "We might be able to put our fangs away for now, as a new report suggests that Xbox is closing in on a deal to divest from Arkane Lyon, the French developer behind the Dishonored franchise, with the tr",
+          "source": "GameSpot",
+          "date": "12-01",
+          "url": "https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report/"
+        },
+        {
+          "title": "Popular AI-Powered WoW: Forever Add-On Is Making A Big Change To Avoid Legal Trouble",
+          "summary": "One of World of Warcraft: Forever's most popular player-made add-ons, Spoken, is undergoing a dramatic change in what appears to be an effort to avoid legal trouble.\n\n\n\nThe add-on, essentially a free ",
+          "source": "GameSpot",
+          "date": "12-01",
+          "url": "https://www.gamespot.com/articles/popular-ai-powered-wow-forever-add-on-is-making-a-big-change-to-avoid-legal-trouble/"
+        },
+        {
+          "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
+          "summary": "To state the obvious, Grand Theft Auto 6 made bank in just its first few days of release. Coupled with preorders, Rockstar's new console-exclusive caper generated billions of dollars in revenue across",
+          "source": "GameSpot",
+          "date": "12-01",
+          "url": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/"
+        },
+        {
+          "title": "PlayStation Plus Free Games For December 2026 Live Now",
+          "summary": "PlayStation has released this month's batch of free games for PlayStation Plus subscribers. All PS Plus members can claim a trio of freebies as of December 1--Tony Hawk's Pro Skater 3+4, Dragon Ball X",
+          "source": "GameSpot",
+          "date": "11-25",
+          "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-december-2026/"
+        },
+        {
+          "title": "The Latest Kirby Is On A Game-Key Card, And Players Have Some Thoughts",
+          "summary": "The exciting news that Kirby and the World Beyond has a release date has been marred for some Nintendo devotees due to the nature of its physical edition. It turns out that the upcoming Switch 2 exclu",
+          "source": "GameSpot",
+          "date": "12-01",
+          "url": "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts/"
+        }
+      ]
+    }
+  ]
+}
