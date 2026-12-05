@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-05",
+  "quote": "「Trump is flip-flopping on Jensen Huang — or is he?」等AI 38条、动漫 10条、游戏 34条——每日精选资讯速览。",
+  "sections": [
+    {
+      "key": "ai",
+      "icon": "🤖",
+      "label": "AI 前沿",
+      "summary": "Trump is flip-flopping on Jensen Huang — or is he?、DoorDash systems were hacked using ‘automated AI tools’、AI video c…",
+      "items": [
+        {
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came",
+          "source": "The Verge",
+          "date": "12-04",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+        },
+        {
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac",
+          "source": "The Verge",
+          "date": "12-04",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        },
+        {
+          "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+          "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypot",
+          "source": "The Verge",
+          "date": "12-04",
+          "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+        },
+        {
+          "title": "Silicon Valley, is this your king?",
+          "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously compete",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+        },
+        {
+          "title": "Rumors of the encryption AI apocalypse keep coming",
+          "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanc",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+        },
+        {
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        },
+        {
+          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+          "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and ",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        },
+        {
+          "title": "My AI shopping agent failed me on Black Friday",
+          "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        },
+        {
+          "title": "LinkedIn still has a ton of AI posts",
+          "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, rep",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+        },
+        {
+          "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+          "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of ",
+          "source": "The Verge",
+          "date": "12-03",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+        }
+      ]
+    },
+    {
+      "key": "anime",
+      "icon": "🎬",
+      "label": "动漫",
+      "summary": "'Akazukin, Tabi no Tochuu de Shitai to Deau.' Reveals Additional Cast, Theme Songs, Second Promo、'Tougen Anki: Nikko …",
+      "items": [
+        {
+          "title": "'Akazukin, Tabi no Tochuu de Shitai to Deau.' Reveals Additional Cast, Theme Songs, Second Promo",
+          "summary": "The livestream event for the television anime adaptation of Aito Aoyagi&#039;s Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme so",
+          "source": "MyAnimeList",
+          "date": "12-05",
+          "url": "https://myanimelist.net/news/75021593?_location=rss"
+        },
+        {
+          "title": "'Tougen Anki: Nikko Kegon no Taki-hen' Announces Supporting Cast Pair",
+          "summary": "The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season ",
+          "source": "MyAnimeList",
+          "date": "12-05",
+          "url": "https://myanimelist.net/news/75021462?_location=rss"
+        },
+        {
+          "title": "Manga 'Sotsugyou Album no Kanojo-tachi' Gets TV Anime",
+          "summary": "A television anime adaptation of Ghost Mikawa and Takami Nobi&#039;s Sotsugyou Album no Kanojo-tachi (The Heroines in My Graduation Albums) manga was announced on Friday, revealing an announcement vis",
+          "source": "MyAnimeList",
+          "date": "12-04",
+          "url": "https://myanimelist.net/news/75017986?_location=rss"
+        },
+        {
+          "title": "'Around 40 Kenja no Isekai Seikatsu Nikki' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+          "summary": "The official website for the Around 40 Kenja no Isekai Seikatsu Nikki (The Diary of a Middle-Aged Sage&#039;s Carefree Life in Another World) television anime revealed the additional cast, staff, them",
+          "source": "MyAnimeList",
+          "date": "12-04",
+          "url": "https://myanimelist.net/news/75017854?_location=rss"
+        },
+        {
+          "title": "Manga 'Kemono Jihen' Ends in Two Chapters",
+          "summary": "The official X (formerly Twitter) account of author Shou Aimoto announced on Friday that the Kemono Jihen manga will end in two more chapters, concluding its 10-year serialization. Aimoto began serial",
+          "source": "MyAnimeList",
+          "date": "12-04",
+          "url": "https://myanimelist.net/news/75017387?_location=rss"
+        },
+        {
+          "title": "'Senren*Banka' Reveals Production Staff, Spring 2027 Debut",
+          "summary": "WWWave Corporation&#039;s Deregula animation label opened an official website for the television anime adaptation of the Senren*Banka visual novel on Friday, revealing the production staff and a tease",
+          "source": "MyAnimeList",
+          "date": "12-04",
+          "url": "https://myanimelist.net/news/75017103?_location=rss"
+        },
+        {
+          "title": "Webtoon 'Doom Breaker' Gets Anime Adaptation in 2027",
+          "summary": "Production company Bandai Namco Filmworks opened an official website for an anime adaptation of Cheongdam&#039;s Doom Breaker webtoon on Friday, revealing the main staff, a super teaser visual (pictur",
+          "source": "MyAnimeList",
+          "date": "12-04",
+          "url": "https://myanimelist.net/news/75016749?_location=rss"
+        },
+        {
+          "title": "North American Anime & Manga Releases for December",
+          "summary": "Here are the North American anime, manga, and light novel releases for December. Week 1: December 1 - 7 Anime Releases Akujiki Reijou to Kyouketsu Koushaku (Pass the Monster Meat, Milady!) Blu-ray Gat",
+          "source": "MyAnimeList",
+          "date": "12-03",
+          "url": "https://myanimelist.net/news/75015912?_location=rss"
+        },
+        {
+          "title": "'Jump+ Shorts' Anime Movie Adapts Three One-Shot Manga in 2027",
+          "summary": "Production company Aniplex opened an official website for an anime movie titled Jump+ Shorts, adapting three one-shot manga published on Shounen Jump+: Kiss shitai Otoko, King, and Utsurou Kanojo-tach",
+          "source": "MyAnimeList",
+          "date": "12-03",
+          "url": "https://myanimelist.net/news/75015384?_location=rss"
+        },
+        {
+          "title": "Manga 'Owari no Seraph' Concludes Serialization",
+          "summary": "The January 2027 issue of monthly Jump SQ. magazine published the 161th and final chapter of Takaya Kagami, Yamato Yamamoto, and Daisuke Furuya&#039;s Owari no Seraph (Seraph of the End) manga on Frid",
+          "source": "MyAnimeList",
+          "date": "12-03",
+          "url": "https://myanimelist.net/news/75015119?_location=rss"
+        }
+      ]
+    },
+    {
+      "key": "game",
+      "icon": "🎮",
+      "label": "游戏",
+      "summary": "Now Available on Steam - Domino VR、Team Fortress 2 Update Released、Now Available on Steam - Angels Fall First, 10% off!",
+      "items": [
+        {
+          "title": "Now Available on Steam - Domino VR",
+          "summary": "Domino VR is Now Available on Steam!Build domino chains as big and silly as you like, then give them a push. Domino VR is a VR physics sandbox with real-scale dominoes, contraptions, 24 puzzle levels,",
+          "source": "Steam",
+          "date": "11-04",
+          "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "Team Fortress 2 Update Released",
+          "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:Added 'No Grenades' style for the General's Greatco",
+          "source": "Steam",
+          "date": "10-12",
+          "url": "https://store.steampowered.com/news/285796/"
+        },
+        {
+          "title": "Now Available on Steam - Angels Fall First, 10% off!",
+          "summary": "Angels Fall First is Now Available on Steam and is 10% off!*From commanding the battle standing on the bridge of your flagship all the way down to tactical infantry firefights - AFF brings together al",
+          "source": "Steam",
+          "date": "07-11",
+          "url": "https://store.steampowered.com/news/275791/"
+        },
+        {
+          "title": "Marvel’s Wolverine update now available, adds new suit, expanded combat options, Permadeath mode, and more",
+          "summary": "Publisher Sony Interactive Entertainment and developer Insomniac Games have released a free update for Marvel&#8217;s &hellip;",
+          "source": "Gematsu",
+          "date": "12-04",
+          "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more"
+        },
+        {
+          "title": "Sanitarium Enhanced launches December 15 for PS5, Xbox Series, PS4, and PC, shortly after for Switch",
+          "summary": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment&#8217;s award-winning 1998 cult horror adventure &hellip;",
+          "source": "Gematsu",
+          "date": "12-04",
+          "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
+        },
+        {
+          "title": "Doom Breaker roguelike action game announced for PS5, Xbox Series, Switch 2, and PC",
+          "summary": "Seoul-based developer Offbeat has announced Doom Breaker, a roguelike action game based on the original &hellip;",
+          "source": "Gematsu",
+          "date": "12-04",
+          "url": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc"
+        },
+        {
+          "title": "Dispatch Season 2 announced",
+          "summary": "AdHoc Studio has announced superhero workplace comedy adventure game sequel Dispatch Season 2. The news &hellip;",
+          "source": "Gematsu",
+          "date": "12-04",
+          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
+        },
+        {
+          "title": "Fourteen Years of Flames ‘Reveal’ trailer, screenshots",
+          "summary": "Publisher 2P Games and Shenzhen, China-based developer Flames Studio have released a 12-minute gameplay trailer &hellip;",
+          "source": "Gematsu",
+          "date": "12-04",
+          "url": "https://www.gematsu.com/2026/12/fourteen-years-of-flames-reveal-trailer-screenshots"
+        },
+        {
+          "title": "Supernatural ice skating adventure game North Shore to be published by Devolver Digital",
+          "summary": "Devolver Digital will publish Ravine Studios-developed supernatural ice skating adventure game North Shore when it &hellip;",
+          "source": "Gematsu",
+          "date": "12-03",
+          "url": "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital"
+        },
+        {
+          "title": "Steampunk kunai action platformer INARI: The Seven Daughters to be published by Devolver Digital",
+          "summary": "Devolver Digital will publish 1HP STUDIO-developed steampunk kunai action platformer INARI: The Seven Daughters when &hellip;",
+          "source": "Gematsu",
+          "date": "12-03",
+          "url": "https://www.gematsu.com/2026/12/steampunk-kunai-action-platformer-inari-the-seven-daughters-to-be-published-by-devolver-digital"
+        }
+      ]
+    }
+  ]
+}
