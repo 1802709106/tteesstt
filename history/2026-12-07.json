@@ -1,13 +1,41 @@
 {
-  "date": "2026-12-06",
-  "quote": "「OpenAI and Anthropic say newfound cryptography vul」等AI 37条、动漫 10条、游戏 34条——每日精选资讯速览。",
+  "date": "2026-12-07",
+  "quote": "「Tesla, SpaceX call off merger over disagreements o」等AI 48条、动漫 10条、游戏 33条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’、YouTube says it’s cutting…",
+      "summary": "Tesla, SpaceX call off merger over disagreements on valuation、QIZ Security raises $19 million Series A, promising bet…",
       "items": [
+        {
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+          "source": "TechCrunch",
+          "date": "12-07",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+          "source": "TechCrunch",
+          "date": "12-07",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+        },
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "source": "TechCrunch",
+          "date": "12-06",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        },
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "source": "TechCrunch",
+          "date": "12-06",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
         {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
           "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -49,34 +77,6 @@
           "source": "TechCrunch",
           "date": "12-04",
           "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-        },
-        {
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-          "source": "TechCrunch",
-          "date": "12-04",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-          "source": "TechCrunch",
-          "date": "12-04",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-        },
-        {
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-          "source": "TechCrunch",
-          "date": "12-04",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-        },
-        {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-          "source": "TechCrunch",
-          "date": "12-03",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
         }
       ]
     },
@@ -84,8 +84,36 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Kininatteru Hito ga Otoko ja Nakatta' Reveals Additional Staff, Ending Theme, Main Promo、'Maiden Blood' Reveals Addi…",
+      "summary": "'Toumei Otoko to Ningen Onna' Creator Begins New Manga、'Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara K…",
       "items": [
+        {
+          "title": "'Toumei Otoko to Ningen Onna' Creator Begins New Manga",
+          "summary": "Iwatobineko, the creator of Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari (The Invisible Man and His Soon-to-Be Wife) began serializing a new manga titled Ookami Onii-san to Issho on LULU",
+          "source": "MyAnimeList",
+          "date": "12-07",
+          "url": "https://myanimelist.net/news/75029998?_location=rss"
+        },
+        {
+          "title": "'Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu' Reveals Additional Cast, Staff, Theme Songs, First Promo",
+          "summary": "The official website of the Shin no Seijo de Aru Watashi wa Tsuihou saremashita. Dakara Kono Kuni wa Mou Owari desu (Because I, the True Saint, Was Banished, That Country Is Done For!) television anim",
+          "source": "MyAnimeList",
+          "date": "12-07",
+          "url": "https://myanimelist.net/news/75029778?_location=rss"
+        },
+        {
+          "title": "Manga 'Hinekure Kishi to Fuwafuwa Himesama' Receives TV Anime Adaptation",
+          "summary": "Publishing company Kadokawa announced a television anime adaptation of Umetarou Aoi&#039;s Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi (The Cynical Knight and Gentle Princess: ",
+          "source": "MyAnimeList",
+          "date": "12-07",
+          "url": "https://myanimelist.net/news/75028454?_location=rss"
+        },
+        {
+          "title": "'Hirayasumi' Unveils Additional Staff, First Promo",
+          "summary": "The official website for the television anime adaptation of Keigo Shinzou&#039;s Hirayasumi manga revealed additional staff members and the main promotional video on Monday. The anime is scheduled to ",
+          "source": "MyAnimeList",
+          "date": "12-07",
+          "url": "https://myanimelist.net/news/75028247?_location=rss"
+        },
         {
           "title": "'Kininatteru Hito ga Otoko ja Nakatta' Reveals Additional Staff, Ending Theme, Main Promo",
           "summary": "The livestream event for the television anime adaptation of Sumiko Arai&#039;s Kininatteru Hito ga Otoko ja Nakatta (The Guy She Was Interested in Wasn&#039;t a Guy at All) manga revealed additional s",
@@ -127,34 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-04",
           "url": "https://myanimelist.net/news/75017986?_location=rss"
-        },
-        {
-          "title": "'Around 40 Kenja no Isekai Seikatsu Nikki' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
-          "summary": "The official website for the Around 40 Kenja no Isekai Seikatsu Nikki (The Diary of a Middle-Aged Sage&#039;s Carefree Life in Another World) television anime revealed the additional cast, staff, them",
-          "source": "MyAnimeList",
-          "date": "12-04",
-          "url": "https://myanimelist.net/news/75017854?_location=rss"
-        },
-        {
-          "title": "Manga 'Kemono Jihen' Ends in Two Chapters",
-          "summary": "The official X (formerly Twitter) account of author Shou Aimoto announced on Friday that the Kemono Jihen manga will end in two more chapters, concluding its 10-year serialization. Aimoto began serial",
-          "source": "MyAnimeList",
-          "date": "12-04",
-          "url": "https://myanimelist.net/news/75017387?_location=rss"
-        },
-        {
-          "title": "'Senren*Banka' Reveals Production Staff, Spring 2027 Debut",
-          "summary": "WWWave Corporation&#039;s Deregula animation label opened an official website for the television anime adaptation of the Senren*Banka visual novel on Friday, revealing the production staff and a tease",
-          "source": "MyAnimeList",
-          "date": "12-04",
-          "url": "https://myanimelist.net/news/75017103?_location=rss"
-        },
-        {
-          "title": "Webtoon 'Doom Breaker' Gets Anime Adaptation in 2027",
-          "summary": "Production company Bandai Namco Filmworks opened an official website for an anime adaptation of Cheongdam&#039;s Doom Breaker webtoon on Friday, revealing the main staff, a super teaser visual (pictur",
-          "source": "MyAnimeList",
-          "date": "12-04",
-          "url": "https://myanimelist.net/news/75016749?_location=rss"
         }
       ]
     },
@@ -184,6 +184,20 @@
           "source": "Steam",
           "date": "07-11",
           "url": "https://store.steampowered.com/news/275791/"
+        },
+        {
+          "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
+          "summary": "Epic Games CEO Tim Sweeney has responded to a rumor that the Fortnite studio is planning to change its pro-AI stance for game development, saying that's not true whatsoever. He made these comments as ",
+          "source": "GameSpot",
+          "date": "12-07",
+          "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/"
+        },
+        {
+          "title": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
+          "summary": "NetherRealm Studios boss and Mortal Kombat co-creator Ed Boon has teased what's next for the fighting game franchise, shooting down rumors that the violent brawler could be rebooted again. In his init",
+          "source": "GameSpot",
+          "date": "12-07",
+          "url": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/"
         },
         {
           "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
@@ -219,20 +233,6 @@
           "source": "GameSpot",
           "date": "12-04",
           "url": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/"
-        },
-        {
-          "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-          "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup.\n",
-          "source": "GameSpot",
-          "date": "12-04",
-          "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
-        },
-        {
-          "title": "Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault",
-          "summary": "GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash. Since then, several current and former Game Informer staff mem",
-          "source": "GameSpot",
-          "date": "12-04",
-          "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/"
         }
       ]
     }
