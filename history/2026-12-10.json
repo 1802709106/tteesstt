@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-10",
+  "quote": "「Google is rolling out its Gemini AI agent for work」等AI 48条、动漫 10条、游戏 42条——每日精选资讯速览。",
+  "sections": [
+    {
+      "key": "ai",
+      "icon": "🤖",
+      "label": "AI 前沿",
+      "summary": "Google is rolling out its Gemini AI agent for work、New York governor says she made ‘over 500’ reforms with the help o…",
+      "items": [
+        {
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcin",
+          "source": "The Verge",
+          "date": "12-09",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+          "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intellige",
+          "source": "The Verge",
+          "date": "12-09",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+        },
+        {
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in ",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York T",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he sai",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        },
+        {
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, ",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        },
+        {
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with ",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        },
+        {
+          "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+          "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least you",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+        },
+        {
+          "title": "The Verge’s 2026 in review",
+          "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural t",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+        },
+        {
+          "title": "New York Times sues SpaceX over Grok copyright infringement",
+          "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Fran",
+          "source": "The Verge",
+          "date": "12-08",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        }
+      ]
+    },
+    {
+      "key": "anime",
+      "icon": "🎬",
+      "label": "动漫",
+      "summary": "'Shishite Ikiru SSS-kyuu Hunter' Unveils Additional Staff, Opening Theme, Third Promo、'Jirai nan desu ka? Chihara-san…",
+      "items": [
+        {
+          "title": "'Shishite Ikiru SSS-kyuu Hunter' Unveils Additional Staff, Opening Theme, Third Promo",
+          "summary": "The official website of the Shishite Ikiru SSS-kyuu Hunter (SSS-Class Revival Hunter) television anime unveiled additional staff, a key visual (pictured), the opening theme, and third promotional vide",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037333?_location=rss"
+        },
+        {
+          "title": "'Jirai nan desu ka? Chihara-san' Reveals Supporting Cast, Theme Songs, Main Promo",
+          "summary": "The official website for the television anime adaptation of Ryon&#039;s Jirai nan desu ka? Chihara-san (Are You a Jirai Girl, Chihara-san?) manga revealed the supporting cast, theme songs, and main pr",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037239?_location=rss"
+        },
+        {
+          "title": "Original TV Anime 'Shirobako' Gets Live-Action Movie in Spring 2027",
+          "summary": "Distribution company Toei Video opened an official website for the live-action movie adaptation of the P.A. Works original television anime Shirobako on Wednesday, revealing the main staff. The live-a",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037109?_location=rss"
+        },
+        {
+          "title": "'Cheat Fuyo' Announces Additional Cast",
+          "summary": "The official X account of the Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni &quot;Kyouka Point&quot; wo Fuyo Dekiru shi, Ore no ",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037045?_location=rss"
+        },
+        {
+          "title": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51",
+          "summary": "Jun Maeda, the acclaimed writer, lyricist, and composer best known for his work on visual novels such as Kanon, Air, Clannad, and Little Busters!, died on November 28 due to pharyngeal cancer. He was ",
+          "source": "MyAnimeList",
+          "date": "12-08",
+          "url": "https://myanimelist.net/news/75033704?_location=rss"
+        },
+        {
+          "title": "'Spirit Circle' Reveals Additional Cast, Staff, Opening Theme, Second Promo",
+          "summary": "The official website for the television anime adaptation of Satoshi Mizukami&#039;s Spirit Circle manga revealed the additional cast, staff, main visual (pictured), opening theme, and second promotion",
+          "source": "MyAnimeList",
+          "date": "12-08",
+          "url": "https://myanimelist.net/news/75033653?_location=rss"
+        },
+        {
+          "title": "Light Novel 'Sekigan Sekiwan Sekkyaku no Majutsushi' Receives Anime Adaptation",
+          "summary": "Publishing company TO Books announced an anime adaptation of Suzusuke&#039;s Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa ",
+          "source": "MyAnimeList",
+          "date": "12-08",
+          "url": "https://myanimelist.net/news/75032944?_location=rss"
+        },
+        {
+          "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Reveals Additional Cast, Staff, Ending Theme, Third Promo",
+          "summary": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff",
+          "source": "MyAnimeList",
+          "date": "12-08",
+          "url": "https://myanimelist.net/news/75032712?_location=rss"
+        },
+        {
+          "title": "'Wanpaku! Touken Ranbu' Unveils Cast Members, First Promo",
+          "summary": "The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the char",
+          "source": "MyAnimeList",
+          "date": "12-08",
+          "url": "https://myanimelist.net/news/75032533?_location=rss"
+        },
+        {
+          "title": "'Toumei Otoko to Ningen Onna' Creator Begins New Manga",
+          "summary": "Iwatobineko, the creator of Toumei Otoko to Ningen Onna: Sonouchi Fuufu ni Naru Futari (The Invisible Man and His Soon-to-Be Wife) began serializing a new manga titled Ookami Onii-san to Issho on LULU",
+          "source": "MyAnimeList",
+          "date": "12-07",
+          "url": "https://myanimelist.net/news/75029998?_location=rss"
+        }
+      ]
+    },
+    {
+      "key": "game",
+      "icon": "🎮",
+      "label": "游戏",
+      "summary": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation、PlayStation Plus Game Catalog Adds GOTY Winner Astro…",
+      "items": [
+        {
+          "title": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
+          "summary": "A Mass Effect TV series is in development at Prime Video, and we’ve learned another detail.\n\n\n\nAccording to Variety, Greg Rucka, a comic book veteran known for his work on Superman, Batman, and Wonder",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/"
+        },
+        {
+          "title": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+          "summary": "The final batch of games for the PlayStation Plus Game Catalog in 2026 has been revealed, and this month, PS Plus Essential and Premium subscribers can grab nine games in total. These will be availabl",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/"
+        },
+        {
+          "title": "Google Reveals Top Trending Games Of 2026, And You Can Guess What Was No. 1",
+          "summary": "As it does each year, Google has published its \"Year in Search\" report for 2026, revealing, among other things, the top \"trending\" searches for the year across a variety of categories, including video",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/google-reveals-top-trending-games-of-2026-and-you-can-guess-what-was-no-1/"
+        },
+        {
+          "title": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
+          "summary": "Last week, Bethesda announced World Pets for Fallout 76, which expands C.A.M.P. Pets and allows them to travel the world with you. This week, the studio is continuing to celebrate pets with A Wastelan",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/a-wasteland-full-of-cats-puts-a-feline-spin-on-fallout/"
+        },
+        {
+          "title": "Pornhub’s Top 10 Most-Searched Video Game Characters Of 2026 Includes GTA 6’s Lucia But Not Jason",
+          "summary": "It's the end of the year, and the adult website Pornhub has released its top 10 list for most-searched video game characters. Despite GTA 6 launching late in the year, one of the game's main character",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/pornhubs-top-10-most-searched-video-game-characters-of-2026-includes-gta-6s-lucia-but-not-jason/"
+        },
+        {
+          "title": "GTA 6’s Stephen Root Reflects On Being In The Biggest Game Ever And Working On It For Three Years",
+          "summary": "Veteran actor Stephen Root plays the drug-runner Brian Heder in GTA 6. He's a major supporting character, and Root's performance drew praise from critics and fans. Root, who won his first Emmy for his",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years/"
+        },
+        {
+          "title": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
+          "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have bladders--and bowels--of steel. While GTA 6 lets",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/"
+        },
+        {
+          "title": "With GTA 6, Rockstar Intentionally Avoided 6-7 Memes And COVID References",
+          "summary": "GTA 6 is full of jokes and references, but, the world being what it is today, one of the challenges for Rockstar was “how to find satire in a post-satire world.” That's according to Rockstar boss Rob ",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/with-gta-6-rockstar-intentionally-avoided-6-7-memes-and-covid-references/"
+        },
+        {
+          "title": "Sonic The Hedgehog 4 Trailer Has Metal Sonic, Amy Rose, And One Very Persistent Eggman",
+          "summary": "https://www.youtube.com/watch?v=lbnbHkpQRPw\n\n\n\n\nThe first trailer for Sonic the Hedgehog 4 has arrived, and it looks like Sonic and friends are taking a trip through time for this new big-screen adven",
+          "source": "GameSpot",
+          "date": "12-08",
+          "url": "https://www.gamespot.com/articles/sonic-the-hedgehog-4-trailer/"
+        },
+        {
+          "title": "PlayStation Wrap-Up 2026 Is Here To Judge Your Questionable Gaming Habits",
+          "summary": "It's that time of year once again, as you can look back on 2026 and do a double take when you see just how many hours you devoted to gaming. Following Microsoft's Xbox recap, Sony has announced that t",
+          "source": "GameSpot",
+          "date": "12-09",
+          "url": "https://www.gamespot.com/articles/playstation-wrap-up-2026-is-here-to-judge-your-questionable-gaming-habits/"
+        }
+      ]
+    }
+  ]
+}
