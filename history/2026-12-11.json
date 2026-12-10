@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-11",
+  "quote": "「Gemini in Chrome can now automatically apply saved」等AI 45条、动漫 10条、游戏 35条——每日精选资讯速览。",
+  "sections": [
+    {
+      "key": "ai",
+      "icon": "🤖",
+      "label": "AI 前沿",
+      "summary": "Gemini in Chrome can now automatically apply saved AI skills、Instinct brings its AI agent to Google Messages with RCS…",
+      "items": [
+        {
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "source": "TechCrunch",
+          "date": "12-10",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        },
+        {
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+          "source": "TechCrunch",
+          "date": "12-10",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        },
+        {
+          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+          "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+          "source": "TechCrunch",
+          "date": "12-10",
+          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+        },
+        {
+          "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+          "source": "TechCrunch",
+          "date": "12-10",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+        },
+        {
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "source": "TechCrunch",
+          "date": "12-10",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+        },
+        {
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "source": "TechCrunch",
+          "date": "12-10",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+        },
+        {
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "source": "TechCrunch",
+          "date": "12-09",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+        },
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "source": "TechCrunch",
+          "date": "12-09",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        },
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "source": "TechCrunch",
+          "date": "12-09",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        },
+        {
+          "title": "AI’s Jevons paradox may be losing steam",
+          "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+          "source": "TechCrunch",
+          "date": "12-09",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+        }
+      ]
+    },
+    {
+      "key": "anime",
+      "icon": "🎬",
+      "label": "动漫",
+      "summary": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo、'Nabe ni Tama wo Uk…",
+      "items": [
+        {
+          "title": "'Futsutsuka na Akujo dewa Gozaimasu ga Part 2' Reveals Additional Cast, Opening Theme, Main Promo",
+          "summary": "The official website for Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den (Though I Am an Inept Villainess) television anime revealed additional cast, opening theme song, and the main ",
+          "source": "MyAnimeList",
+          "date": "12-10",
+          "url": "https://myanimelist.net/news/75040837?_location=rss"
+        },
+        {
+          "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+          "summary": "The official website for the television anime adaptation of Juntarou Aoki and Shin Moriyama&#039;s Nabe ni Tama wo Ukenagara (Getting Shots on Frying Pan) manga revealed the additional cast, staff, th",
+          "source": "MyAnimeList",
+          "date": "12-10",
+          "url": "https://myanimelist.net/news/75040710?_location=rss"
+        },
+        {
+          "title": "'30-sai made Doutei dato Mahoutsukai ni Nareru Rashii' Creator Begins New Manga in January 2027",
+          "summary": "Yuu Toyota, the creator of 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii (Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!), announced on X (formerly Twitter) on November 30 that",
+          "source": "MyAnimeList",
+          "date": "12-10",
+          "url": "https://myanimelist.net/news/75040348?_location=rss"
+        },
+        {
+          "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
+          "summary": "Production company Kadokawa announced an anime adaptation of Midori Yuuma&#039;s Maydare Tensei Monogatari (Tales of Reincarnation in Maydare: This World&#039;s Worst Witch) light novel on Thursday, r",
+          "source": "MyAnimeList",
+          "date": "12-10",
+          "url": "https://myanimelist.net/news/75040162?_location=rss"
+        },
+        {
+          "title": "Manga 'Ogami Tsumiki to Kinichijou.' Receives TV Anime Adaptation in 2027",
+          "summary": "Production company Aniplex opened an official website for a television anime adaptation of Miyu Morishita&#039;s Ogami Tsumiki to Kinichijou. (Tsumiki Ogami&#039;s Not-So-Ordinary Life) manga on Thurs",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75039391?_location=rss"
+        },
+        {
+          "title": "Manga 'Yancha Gal no Anjou-san' Gets Anime Adaptation",
+          "summary": "Mangaka Yuuichi Katou&#039;s official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production. Katou began serializing the sch",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75038780?_location=rss"
+        },
+        {
+          "title": "'Shishite Ikiru SSS-kyuu Hunter' Unveils Additional Staff, Opening Theme, Third Promo",
+          "summary": "The official website of the Shishite Ikiru SSS-kyuu Hunter (SSS-Class Revival Hunter) television anime unveiled additional staff, a key visual (pictured), the opening theme, and third promotional vide",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037333?_location=rss"
+        },
+        {
+          "title": "'Jirai nan desu ka? Chihara-san' Reveals Supporting Cast, Theme Songs, Main Promo",
+          "summary": "The official website for the television anime adaptation of Ryon&#039;s Jirai nan desu ka? Chihara-san (Are You a Jirai Girl, Chihara-san?) manga revealed the supporting cast, theme songs, and main pr",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037239?_location=rss"
+        },
+        {
+          "title": "Original TV Anime 'Shirobako' Gets Live-Action Movie in Spring 2027",
+          "summary": "Distribution company Toei Video opened an official website for the live-action movie adaptation of the P.A. Works original television anime Shirobako on Wednesday, revealing the main staff. The live-a",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037109?_location=rss"
+        },
+        {
+          "title": "'Cheat Fuyo' Announces Additional Cast",
+          "summary": "The official X account of the Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni &quot;Kyouka Point&quot; wo Fuyo Dekiru shi, Ore no ",
+          "source": "MyAnimeList",
+          "date": "12-09",
+          "url": "https://myanimelist.net/news/75037045?_location=rss"
+        }
+      ]
+    },
+    {
+      "key": "game",
+      "icon": "🎮",
+      "label": "游戏",
+      "summary": "Now Available on Steam - Domino VR、Team Fortress 2 Update Released、Now Available on Steam - Angels Fall First, 10% off!",
+      "items": [
+        {
+          "title": "Now Available on Steam - Domino VR",
+          "summary": "Domino VR is Now Available on Steam!Build domino chains as big and silly as you like, then give them a push. Domino VR is a VR physics sandbox with real-scale dominoes, contraptions, 24 puzzle levels,",
+          "source": "Steam",
+          "date": "11-04",
+          "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "Team Fortress 2 Update Released",
+          "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:Added 'No Grenades' style for the General's Greatco",
+          "source": "Steam",
+          "date": "10-12",
+          "url": "https://store.steampowered.com/news/285796/"
+        },
+        {
+          "title": "Now Available on Steam - Angels Fall First, 10% off!",
+          "summary": "Angels Fall First is Now Available on Steam and is 10% off!*From commanding the battle standing on the bridge of your flagship all the way down to tactical infantry firefights - AFF brings together al",
+          "source": "Steam",
+          "date": "07-11",
+          "url": "https://store.steampowered.com/news/275791/"
+        },
+        {
+          "title": "Famitsu Sales: 11/30/26 – 12/6/26",
+          "summary": "Famitsu has published its estimated physical game software data for Japan for the week of &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/famitsu-sales-11-30-26-12-6-26"
+        },
+        {
+          "title": "CONTROL Resonant version 1.5 update now available, adds Photo Mode, narrative-focused Story Mode, and more",
+          "summary": "Remedy Entertainment has released the version 1.5 update for supernatural action RPG CONTROL Resonant, which &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/control-resonant-version-1-5-update-now-available-adds-photo-mode-narrative-focused-story-mode-and-more"
+        },
+        {
+          "title": "007 First Light free DLC ‘You Only Live Once’ now available",
+          "summary": "IO Interactive has released 007 First Light free downloadable content &#8220;You Only Live Once,&#8221; which &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/007-first-light-free-dlc-you-only-live-once-now-available"
+        },
+        {
+          "title": "Professor Layton and the New World of Steam sales top 500,000",
+          "summary": "Total sales for puzzle adventure game Professor Layton and the New World of Steam have &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/professor-layton-and-the-new-world-of-steam-sales-top-500000"
+        },
+        {
+          "title": "Raiden Fighters Remix Collection coming to PC on December 24",
+          "summary": "Publisher H2 Interactive and developer MOSS will release shoot &#8217;em up collection Raiden Fighters Remix &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24"
+        },
+        {
+          "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
+          "summary": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026"
+        },
+        {
+          "title": "Dokapon Kingdom: Connect 2 introduces Mine Yoshizaki-designed characters, Endgame Rush mode",
+          "summary": "Publishers Compile Heart and Idea Factory International, and developer Sting have released new information and &hellip;",
+          "source": "Gematsu",
+          "date": "12-10",
+          "url": "https://www.gematsu.com/2026/12/dokapon-kingdom-connect-2-introduces-mine-yoshizaki-designed-characters-endgame-rush-mode"
+        }
+      ]
+    }
+  ]
+}
