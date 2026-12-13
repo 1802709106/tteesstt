@@ -1,13 +1,27 @@
 {
-  "date": "2026-12-13",
-  "quote": "「Ex-OpenAI and Anthropic safety insiders turn to la」等AI 35条、动漫 10条、游戏 37条——每日精选资讯速览。",
+  "date": "2026-12-14",
+  "quote": "「There’s more to the AI viking slop that’s circulat」等AI 34条、动漫 10条、游戏 33条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers、OpenAI reportedly sees major re…",
+      "summary": "There’s more to the AI viking slop that’s circulating the internet、Researchers found that video games like Tetris can…",
       "items": [
+        {
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "source": "TechCrunch",
+          "date": "12-13",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "source": "TechCrunch",
+          "date": "12-13",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
         {
           "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
           "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
@@ -63,20 +77,6 @@
           "source": "TechCrunch",
           "date": "12-10",
           "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-        },
-        {
-          "title": "Gemini in Chrome can now automatically apply saved AI skills",
-          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-          "source": "TechCrunch",
-          "date": "12-10",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        },
-        {
-          "title": "Instinct brings its AI agent to Google Messages with RCS support",
-          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-          "source": "TechCrunch",
-          "date": "12-10",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
         }
       ]
     },
@@ -84,8 +84,36 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast、Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Sum…",
+      "summary": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut、Manga 'Exorcist no Kiyoshi-kun' Gets …",
       "items": [
+        {
+          "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+          "summary": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser vi",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75052059?_location=rss"
+        },
+        {
+          "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
+          "summary": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui&#039;s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual ",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75052038?_location=rss"
+        },
+        {
+          "title": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
+          "summary": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman&#039;s comdey manga will premiere on Ja",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75051511?_location=rss"
+        },
+        {
+          "title": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
+          "summary": "The official website for the television anime adaptation of Rinne Ishida&#039;s Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pict",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75051384?_location=rss"
+        },
         {
           "title": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast",
           "summary": "The official X (formerly Twitter) account for the television anime adaptation of Nao Iwamoto&rsquo;s Marronnier Oukoku no Shichinin no Kishi (The Seven Knights of the Marronnier Kingdom) manga unveile",
@@ -127,34 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-11",
           "url": "https://myanimelist.net/news/75044831?_location=rss"
-        },
-        {
-          "title": "'Ore to Yuu-nii!' Reveals Additional Cast, Staff, Opening Theme, Main Promo",
-          "summary": "The official website for the television anime adaptation of Miyuki Nakayama&#039;s Shota Oni boys love manga revealed additional cast, staff, main visual (pictured), opening theme song, and the main p",
-          "source": "MyAnimeList",
-          "date": "12-11",
-          "url": "https://myanimelist.net/news/75043911?_location=rss"
-        },
-        {
-          "title": "Manga 'Black Night Parade' Gets TV Anime in 2027",
-          "summary": "Production company Good Smile Company announced a television anime adaptation of Hikaru Nakamura&#039;s Black Night Parade manga on Friday, revealing the main cast, staff, a teaser visual (pictured), ",
-          "source": "MyAnimeList",
-          "date": "12-11",
-          "url": "https://myanimelist.net/news/75043889?_location=rss"
-        },
-        {
-          "title": "Manga 'Tensei Majo wa Horobi wo Tsugeru' Receives TV Anime Adaptation in 2027",
-          "summary": "Production company Kadokawa opened an official website for a television anime adaptation of Tail Yuzuhara and sora&#039;s Tensei Majo wa Horobi wo Tsugeru (A Reincarnated Witch Spells Doom) manga on F",
-          "source": "MyAnimeList",
-          "date": "12-11",
-          "url": "https://myanimelist.net/news/75043506?_location=rss"
-        },
-        {
-          "title": "'Yami Shibai' 18th Season Announced for Winter 2027",
-          "summary": "Television station TV Tokyo announced a 18th season for the Yami Shibai short horror anime series on Friday. The official website also revealed the staff, cast, key visual (pictured), and the theme so",
-          "source": "MyAnimeList",
-          "date": "12-11",
-          "url": "https://myanimelist.net/news/75043839?_location=rss"
         }
       ]
     },
@@ -184,6 +184,13 @@
           "source": "Steam",
           "date": "07-11",
           "url": "https://store.steampowered.com/news/275791/"
+        },
+        {
+          "title": "Halo: Campaign Evolved ‘Firefight’ update launches December 15",
+          "summary": "Publisher Xbox Game Studios and developer Halo Studios will release the &#8220;Firefight&#8221; update for Halo: &hellip;",
+          "source": "Gematsu",
+          "date": "12-12",
+          "url": "https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15"
         },
         {
           "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
@@ -226,13 +233,6 @@
           "source": "Gematsu",
           "date": "12-11",
           "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc"
-        },
-        {
-          "title": "Forza Horizon 6 expansion ‘Racers Paradise’ announced",
-          "summary": "Publisher Xbox Game Studios and developer Playground Games have announced Forza Horizon 6 expansion &#8220;Racers &hellip;",
-          "source": "Gematsu",
-          "date": "12-11",
-          "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced"
         }
       ]
     }
