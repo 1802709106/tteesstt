@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-15",
+  "quote": "「OpenAI’s Skydive offers high-speed voice-controlle」等AI 43条、动漫 10条、游戏 35条——每日精选资讯速览。",
+  "sections": [
+    {
+      "key": "ai",
+      "icon": "🤖",
+      "label": "AI 前沿",
+      "summary": "OpenAI’s Skydive offers high-speed voice-controlled computer use、Apple says Siri Recap and Live Rewind won’t ship wit…",
+      "items": [
+        {
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+          "source": "TechCrunch",
+          "date": "12-14",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+          "source": "TechCrunch",
+          "date": "12-14",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        },
+        {
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+          "source": "TechCrunch",
+          "date": "12-14",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "source": "TechCrunch",
+          "date": "12-13",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "title": "There’s more to the AI viking slop that’s circulating on the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "source": "TechCrunch",
+          "date": "12-13",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/"
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "source": "TechCrunch",
+          "date": "12-13",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+          "source": "TechCrunch",
+          "date": "12-12",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "source": "TechCrunch",
+          "date": "12-12",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+          "source": "TechCrunch",
+          "date": "12-11",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        },
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+          "source": "TechCrunch",
+          "date": "12-11",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        }
+      ]
+    },
+    {
+      "key": "anime",
+      "icon": "🎬",
+      "label": "动漫",
+      "summary": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization、Manga 'Haru no Arashi to Monster' Gets TV Anime…",
+      "items": [
+        {
+          "title": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization",
+          "summary": "Yuu Tsurusaki and Chibimaru&#039;s Fantasy Bishoujo Juniku Ojisan to (Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout) manga ended its serialization on Monday. The 277th and f",
+          "source": "MyAnimeList",
+          "date": "12-14",
+          "url": "https://myanimelist.net/news/75055936?_location=rss"
+        },
+        {
+          "title": "Manga 'Haru no Arashi to Monster' Gets TV Anime in 2027",
+          "summary": "Production company Kadokawa opened an official website for a television anime adaptation of Mitsubachi Miyuki&#039;s Haru no Arashi to Monster (Spring Storm and Monster) manga on Tuesday, revealing th",
+          "source": "MyAnimeList",
+          "date": "12-14",
+          "url": "https://myanimelist.net/news/75055758?_location=rss"
+        },
+        {
+          "title": "'Houkago Kitaku Biyori' Reveals Main Cast, Staff, Teaser Promo",
+          "summary": "The official website for the television anime adaptation of Mai Matsuda&#039;s Houkago Kitaku Biyori (Journey Home After School) manga revealed main cast, staff, a second teaser visual (pictured), and",
+          "source": "MyAnimeList",
+          "date": "12-14",
+          "url": "https://myanimelist.net/news/75055299?_location=rss"
+        },
+        {
+          "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair",
+          "summary": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime unveiled supporting cast pair o",
+          "source": "MyAnimeList",
+          "date": "12-14",
+          "url": "https://myanimelist.net/news/75055087?_location=rss"
+        },
+        {
+          "title": "Funk-Rock Band BRADIO Announces Hiatus Following 2027 Activities",
+          "summary": "Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group&mdash;consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama",
+          "source": "MyAnimeList",
+          "date": "12-14",
+          "url": "https://myanimelist.net/news/75054200?_location=rss"
+        },
+        {
+          "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+          "summary": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser vi",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75052059?_location=rss"
+        },
+        {
+          "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
+          "summary": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui&#039;s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual ",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75052038?_location=rss"
+        },
+        {
+          "title": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
+          "summary": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman&#039;s comdey manga will premiere on Ja",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75051511?_location=rss"
+        },
+        {
+          "title": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
+          "summary": "The official website for the television anime adaptation of Rinne Ishida&#039;s Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pict",
+          "source": "MyAnimeList",
+          "date": "12-13",
+          "url": "https://myanimelist.net/news/75051384?_location=rss"
+        },
+        {
+          "title": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast",
+          "summary": "The official X (formerly Twitter) account for the television anime adaptation of Nao Iwamoto&rsquo;s Marronnier Oukoku no Shichinin no Kishi (The Seven Knights of the Marronnier Kingdom) manga unveile",
+          "source": "MyAnimeList",
+          "date": "12-12",
+          "url": "https://myanimelist.net/news/75048919?_location=rss"
+        }
+      ]
+    },
+    {
+      "key": "game",
+      "icon": "🎮",
+      "label": "游戏",
+      "summary": "Now Available on Steam - Domino VR、Team Fortress 2 Update Released、Now Available on Steam - Angels Fall First, 10% off!",
+      "items": [
+        {
+          "title": "Now Available on Steam - Domino VR",
+          "summary": "Domino VR is Now Available on Steam!Build domino chains as big and silly as you like, then give them a push. Domino VR is a VR physics sandbox with real-scale dominoes, contraptions, 24 puzzle levels,",
+          "source": "Steam",
+          "date": "11-04",
+          "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "Team Fortress 2 Update Released",
+          "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:Added 'No Grenades' style for the General's Greatco",
+          "source": "Steam",
+          "date": "10-12",
+          "url": "https://store.steampowered.com/news/285796/"
+        },
+        {
+          "title": "Now Available on Steam - Angels Fall First, 10% off!",
+          "summary": "Angels Fall First is Now Available on Steam and is 10% off!*From commanding the battle standing on the bridge of your flagship all the way down to tactical infantry firefights - AFF brings together al",
+          "source": "Steam",
+          "date": "07-11",
+          "url": "https://store.steampowered.com/news/275791/"
+        },
+        {
+          "title": "The Acer Nitro GeForce RTX 5070 Prebuilt Gaming PC Drops to $1,599 Shipped at Walmart",
+          "summary": "Excellent rig for 1080p and 1440p gaming, and it's capable enough to run games in 4K as well.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/acer-nitro-rtx-5070-prebuilt-gaming-pc-deal-december-2026"
+        },
+        {
+          "title": "For Today Only, Death Stranding 2: On the Beach for PS5 Drops to $29.99 at Best Buy",
+          "summary": "Delivery simulator on steroids.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/death-stranding-2-ps5-deal-december-2026"
+        },
+        {
+          "title": "Lady Gaga on Playing Aurelia in The Witcher 4 – 'I Really Want to Respect and Honor The Witcher Fans'",
+          "summary": "CD Projekt Red's next big RPG has star power like never before; Lady Gaga tells us all about what it was like to play Aurelia in The Witcher 4.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/lady-gaga-on-playing-aurelia-in-the-witcher-4-i-really-want-to-respect-and-honor-the-witcher-fans"
+        },
+        {
+          "title": "The 20 Best Roguelike Games",
+          "summary": "Discover the 20 best roguelike games to play right now, from tactical deckbuilders to brutal dungeon crawlers that will hook you for just one more run.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/top-10-roguelikes"
+        },
+        {
+          "title": "Today’s Best Deals: $10 Off GTA 6 for PS5, Samsung Switch 2 Memory Card, and Silent Hill: Townfall",
+          "summary": "Don’t miss discounts on LEGO, Switch 2 games, and more awesome gifts.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/best-deals-for-december-14-2026"
+        },
+        {
+          "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 40% Off",
+          "summary": "Every avid Switch 2 gamer will need extra storage space eventually, so get it while it's on sale.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026"
+        },
+        {
+          "title": "You Can Now Preorder The Stunning Duskbloods Limited Edition Nintendo Switch 2 In The UK",
+          "summary": "Pre-order The Duskbloods Limited Edition Nintendo Switch 2 for £434.85 at ShopTo, or £426.15 with Gold membership, ahead of its 18 March 2027 release.",
+          "source": "IGN",
+          "date": "12-14",
+          "url": "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk"
+        }
+      ]
+    }
+  ]
+}
