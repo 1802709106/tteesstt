@@ -1,82 +1,82 @@
 {
   "date": "2026-12-16",
-  "quote": "「Gemini’s computer use is now free on Mac」等AI 46条、动漫 10条、游戏 32条——每日精选资讯速览。",
+  "quote": "「Adobe will let Photoshop and Lightroom users turn 」等AI 47条、动漫 10条、游戏 34条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "Gemini’s computer use is now free on Mac、The New York Times reaches AI licensing deal with Google、AI is getting smart…",
+      "summary": "Adobe will let Photoshop and Lightroom users turn off generative AI、Meta brings Muse to India after forcing Instinct …",
       "items": [
         {
-          "title": "Gemini’s computer use is now free on Mac",
-          "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live pre",
-          "source": "The Verge",
-          "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+          "source": "TechCrunch",
+          "date": "12-16",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
         },
         {
-          "title": "The New York Times reaches AI licensing deal with Google",
-          "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well",
-          "source": "The Verge",
-          "date": "12-15",
-          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "summary": "Muse app will be available only on iOS in India at launch",
+          "source": "TechCrunch",
+          "date": "12-16",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
         },
         {
-          "title": "AI is getting smarter — and better at hiding what it’s up to",
-          "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found t",
-          "source": "The Verge",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
         },
         {
-          "title": "Muse AI now has a Windows app",
-          "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the w",
-          "source": "The Verge",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         },
         {
-          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongsid",
-          "source": "The Verge",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
         },
         {
-          "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-          "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past y",
-          "source": "The Verge",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
         },
         {
-          "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-          "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Bel",
-          "source": "The Verge",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
         },
         {
-          "title": "Public’s new trading platform is built around AI",
-          "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up ",
-          "source": "The Verge",
+          "title": "AI agents are running into a busywork problem",
+          "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
         },
         {
-          "title": "In 2026, AI entertainment was still too sloppy for its own good",
-          "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studio",
-          "source": "The Verge",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
         },
         {
-          "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-          "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, ",
-          "source": "The Verge",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+          "source": "TechCrunch",
           "date": "12-15",
-          "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
         }
       ]
     },
@@ -84,8 +84,29 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo、'Juuheisou-gata Joshikousei' Reveal…",
+      "summary": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation、'Code Gea…",
       "items": [
+        {
+          "title": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
+          "summary": "An anime adaptation of Masai and Yuu Mitsukoe&#039;s Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha. (The Lazy Boy Is, in Fact, the Strongest and Most Brutal Assassin.) m",
+          "source": "MyAnimeList",
+          "date": "12-16",
+          "url": "https://myanimelist.net/news/75061030?_location=rss"
+        },
+        {
+          "title": "'Code Geass: Hoshi Oi no Aspal' Reveals Additional Cast, First Promo",
+          "summary": "The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is schedule",
+          "source": "MyAnimeList",
+          "date": "12-16",
+          "url": "https://myanimelist.net/news/75061028?_location=rss"
+        },
+        {
+          "title": "Light Novel 'Potion-danomi de Ikinobimasu!' Concludes With 14th Volume",
+          "summary": "The official X (formerly Twitter) account for the illustrator Sukima announced on December 10 that FUNA&#039;s Potion-danomi de Ikinobimasu! (I Shall Survive Using Potions!) light novel will end with ",
+          "source": "MyAnimeList",
+          "date": "12-16",
+          "url": "https://myanimelist.net/news/75060551?_location=rss"
+        },
         {
           "title": "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
           "summary": "The official Japanese website for Chinese original web anime Bai Ri Cheng Wang (Crowned in a Hundred Days) unveiled additional Japanese dub cast, theme songs and main promotional video on Tuesday. The",
@@ -134,27 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-14",
           "url": "https://myanimelist.net/news/75055087?_location=rss"
-        },
-        {
-          "title": "Funk-Rock Band BRADIO Announces Hiatus Following 2027 Activities",
-          "summary": "Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group&mdash;consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama",
-          "source": "MyAnimeList",
-          "date": "12-14",
-          "url": "https://myanimelist.net/news/75054200?_location=rss"
-        },
-        {
-          "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
-          "summary": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser vi",
-          "source": "MyAnimeList",
-          "date": "12-13",
-          "url": "https://myanimelist.net/news/75052059?_location=rss"
-        },
-        {
-          "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
-          "summary": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui&#039;s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual ",
-          "source": "MyAnimeList",
-          "date": "12-13",
-          "url": "https://myanimelist.net/news/75052038?_location=rss"
         }
       ]
     },
@@ -162,77 +162,77 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Now Available on Steam - Domino VR、Team Fortress 2 Update Released、Now Available on Steam - Angels Fall First, 10% off!",
+      "summary": "A Giant Sphere Could Arrive Right By Super Nintendo World、EA Changes Forever As It Becomes Savvy Entertainment Under …",
       "items": [
         {
-          "title": "Now Available on Steam - Domino VR",
-          "summary": "Domino VR is Now Available on Steam!Build domino chains as big and silly as you like, then give them a push. Domino VR is a VR physics sandbox with real-scale dominoes, contraptions, 24 puzzle levels,",
-          "source": "Steam",
-          "date": "11-04",
-          "url": "https://store.steampowered.com/news/290724/"
+          "title": "A Giant Sphere Could Arrive Right By Super Nintendo World",
+          "summary": "New York Knicks owner James Dolan's Sphere Entertainment has announced plans to build the next Sphere venue at Universal Orlando Resort's Epic Universe theme park, which is home to, among other things",
+          "source": "GameSpot",
+          "date": "12-16",
+          "url": "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/"
         },
         {
-          "title": "Team Fortress 2 Update Released",
-          "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:Added 'No Grenades' style for the General's Greatco",
-          "source": "Steam",
-          "date": "10-12",
-          "url": "https://store.steampowered.com/news/285796/"
+          "title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+          "summary": "The future of gaming giant Electronic Arts continues to take shape following the company's acquisition led by Saudi Arabia's Public Investment Fund (PIF) for a record $55 billion. As reports indicated",
+          "source": "GameSpot",
+          "date": "12-16",
+          "url": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/"
         },
         {
-          "title": "Now Available on Steam - Angels Fall First, 10% off!",
-          "summary": "Angels Fall First is Now Available on Steam and is 10% off!*From commanding the battle standing on the bridge of your flagship all the way down to tactical infantry firefights - AFF brings together al",
-          "source": "Steam",
-          "date": "07-11",
-          "url": "https://store.steampowered.com/news/275791/"
+          "title": "Remedy Didn’t Want Control Resonant To Look Like Yet Another Open-World New York Game",
+          "summary": "Even if you've never visited New York City, you've likely explored it through video games. Manhattan has been a popular destination for open-world games for decades, and in Control Resonant, paranorma",
+          "source": "GameSpot",
+          "date": "12-16",
+          "url": "https://www.gamespot.com/articles/remedy-didnt-want-control-resonant-to-look-like-yet-another-open-world-new-york-game/"
         },
         {
-          "title": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset",
-          "summary": "Wireless freedom with ZERO downtime.",
-          "source": "IGN",
+          "title": "GTA 6 Gets A $10 Discount On PS5",
+          "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5.\n\n\n\nAmazon's Woot is currently selling the PS5 edition",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-december-2026"
+          "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/"
         },
         {
-          "title": "WoW Forever May Have Helped Tennis Player Taylor Fritz Win a Huge Tournament",
-          "summary": "World of Warcraft has long had a reputation for being addictive and possibly ruining your potential, but it turns out that playing the game may have actually helped tennis player Taylor Fritz win a to",
-          "source": "IGN",
+          "title": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
+          "summary": "Microsoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics. \n\n\n\nHe said he believes 2027 will be the year that \"Microsoft stops pret",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/wow-forever-may-have-helped-tennis-player-taylor-fritz-win-a-huge-tournament"
+          "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/"
         },
         {
-          "title": "Manni L. Perez’s Game Awards Win Has Fans Going Down the Rabbit Hole of Her Past Roles",
-          "summary": "Manni L. Perez is best known for playing Lucia Caminos in GTA 6, but did you know that she’s also performed in major shows like Law and Order: SVU and Jessica Jones?",
-          "source": "IGN",
+          "title": "World Of Warcraft Is Slowing Down Its Patch Cycles, As Blizzard Delays Major Update",
+          "summary": "World of Warcraft: Midnight's next major update, titled Eclipse, will be coming several weeks later than originally expected, with Blizzard stating it's giving the patch \"more time to bake.\"\n\n\n\nOrigin",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles"
+          "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/"
         },
         {
-          "title": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
-          "summary": "Back in October, a fan used Claude to create a performance patch for The Elder Scrolls IV: Oblivion Remastered, after developers Bethesda Game Studios and Virtuos left it without updates. Now the expe",
-          "source": "IGN",
+          "title": "A New Halo Movie Is On The Way, But It’s Not What You Think",
+          "summary": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago. Instead, Halo'd, is a satirical comedy about Bungie, the studio that created the Halo ",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda"
+          "url": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/"
         },
         {
-          "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-          "summary": "Slayer’s Kerry King revealed that he vetoed several bands and songs from the radio station he co-hosts in GTA 6 — and a recent post from Avenged Sevenfold’s M. Shadows hints that the group could have ",
-          "source": "IGN",
+          "title": "The Witcher 4’s Matthew Lewis Discusses His First Gaming Role And If He’s Team Triss Or Yennefer",
+          "summary": "The Witcher 4 features a celebrity cast, including Harry Potter actor Matthew Lewis in his first video game role. Lewis plays King Tankred, and he voices the character and provided the motion-capture.",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station"
+          "url": "https://www.gamespot.com/articles/the-witcher-4s-matthew-lewis-discusses-his-first-gaming-role-and-if-hes-team-triss-or-yennefer/"
         },
         {
-          "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
-          "summary": "After two years of early access, Path of Exile 2 is fully out, with a completed six-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the k",
-          "source": "IGN",
+          "title": "KOTOR Remake Has No Game Pass Deal Or Release Window, Dev Clarifies",
+          "summary": "A trailer for the Knights of the Old Republic remake that leaked ahead of schedule showed a 2027 release window and alluded to the game releasing into Xbox Game Pass. When the trailer debuted at The G",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over"
+          "url": "https://www.gamespot.com/articles/kotor-remake-has-no-game-pass-deal-or-release-window-dev-clarifies/"
         },
         {
-          "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 40% Off",
-          "summary": "Every avid Switch 2 gamer will need extra storage space eventually, so get it while it's on sale.",
-          "source": "IGN",
+          "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+          "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban. Apparently thanks to AI moderation tools not working as intended, players who u",
+          "source": "GameSpot",
           "date": "12-15",
-          "url": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026"
+          "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/"
         }
       ]
     }
