@@ -1,13 +1,27 @@
 {
-  "date": "2026-12-19",
-  "quote": "「a16z star Martin Casado on why we shouldn’t fear a」等AI 34条、动漫 10条、游戏 34条——每日精选资讯速览。",
+  "date": "2026-12-20",
+  "quote": "「FAA whistleblower says AI rollout is leaving air t」等AI 35条、动漫 10条、游戏 37条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse、EFF calls on Google to let everyone turn o…",
+      "summary": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’、Is Anthropic restricti…",
       "items": [
+        {
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "source": "TechCrunch",
+          "date": "12-19",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "source": "TechCrunch",
+          "date": "12-19",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
         {
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
           "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -63,20 +77,6 @@
           "source": "TechCrunch",
           "date": "12-17",
           "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
-        },
-        {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-          "source": "TechCrunch",
-          "date": "12-17",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-        },
-        {
-          "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-          "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-          "source": "TechCrunch",
-          "date": "12-17",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
         }
       ]
     },
@@ -84,8 +84,50 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut、Fifth 'Boku no Hero Academia' A…",
+      "summary": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027、'Haikyuu!…",
       "items": [
+        {
+          "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
+          "summary": "The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday. The new season, subtitled Kyoto - Shiigyaku Kikyou-hen (Kyoto Operation Bellfl",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072631?_location=rss"
+        },
+        {
+          "title": "'Haikyuu!! Movie: vs. Chiisana Kyojin' Announces Additional Cast",
+          "summary": "The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed additional cast and a third teaser promotional video for the second part of the two-part movie, Haikyuu!! Movie: vs. Chiisana Kyojin, on Sund",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072432?_location=rss"
+        },
+        {
+          "title": "'Dandadan' Gets Movie in 2028, 3rd Season Airs in Summer 2027",
+          "summary": "The Dandadan Jump Super Stage at Jump Festa 2027 unveiled an anime movie, its main staff, visual (pictured below right) two additional cast, staff, and a key visual (pictured top right) for the third ",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072236?_location=rss"
+        },
+        {
+          "title": "'Chainsaw Man: Shikaku-hen' Unveils Supporting Cast, Third Teaser Promo for Summer 2027",
+          "summary": "The Jump Super Stage for Chainsaw Man: Shikaku-hen (Chainsaw Man: Assassins Arc) at Jump Festa 2027 revealed five supporting cast and a third teaser promotional video on Sunday. The anime series adapt",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072092?_location=rss"
+        },
+        {
+          "title": "'Haikyuu!! Bakemono-tachi no Iku Tokoro' Reveals Cast Pair, Teaser Promo",
+          "summary": "The Haikyuu!! Jump Super Stage at Jump Festa 2027 revealed an additional cast pair and a teaser promotional video for the special short anime, Haikyuu!! Bakemono-tachi no Iku Tokoro on Sunday. The spe",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072040?_location=rss"
+        },
+        {
+          "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
+          "summary": "The Jump Studio special stage commemorating the 20th anniversary of the Katekyou Hitman Reborn! (Reborn!) anime series announced a new anime project for Akira Amano&#039;s action comedy manga on Sunda",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072027?_location=rss"
+        },
         {
           "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
           "summary": "The official website for the television anime adaptation of Tsukasa Unohana&#039;s Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a tease",
@@ -113,48 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-19",
           "url": "https://myanimelist.net/news/75069499?_location=rss"
-        },
-        {
-          "title": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-          "summary": "The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapti",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75069199?_location=rss"
-        },
-        {
-          "title": "'Kagurabachi' Reveals Additional Staff, First Promo",
-          "summary": "The Kagurabachi Jump Super Stage at Jump Festa 2027 revealed additional staff, the first key visual (pictured), and first promotional video on Saturday. The anime series adapting Takeru Hokazono&#039;",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75069182?_location=rss"
-        },
-        {
-          "title": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
-          "summary": "The Jumptoon booth at Jump Festa 2027 announced a television anime adaptation of Kiraku Kishima and Aru Sakamine&#039;s Last Boss Shoujo Akari (Akari The Final Boss Girl) web manga on Saturday, reveal",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75068788?_location=rss"
-        },
-        {
-          "title": "Winter 2027 Preview",
-          "summary": "In this thread, you&#039;ll find a comprehensive list of Winter 2027 titles with an accompanying promotional video, commercial, teaser, or trailer. This post will be updated to include a video for tit",
-          "source": "MyAnimeList",
-          "date": "12-18",
-          "url": "https://myanimelist.net/news/75067521?_location=rss"
-        },
-        {
-          "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
-          "summary": "The official website for the television anime adaptation of Lee Fiok&#039;s 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. Th",
-          "source": "MyAnimeList",
-          "date": "12-18",
-          "url": "https://myanimelist.net/news/75067044?_location=rss"
-        },
-        {
-          "title": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
-          "summary": "The official website for the short television anime adaptation of Gotounimo&#039;s 4-koma manga revealed additional cast, theme song, a key visual (pictured) and the main promotional video for the sec",
-          "source": "MyAnimeList",
-          "date": "12-18",
-          "url": "https://myanimelist.net/news/75066938?_location=rss"
         }
       ]
     },
