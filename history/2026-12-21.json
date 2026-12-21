@@ -1,13 +1,41 @@
 {
-  "date": "2026-12-20",
-  "quote": "「FAA whistleblower says AI rollout is leaving air t」等AI 35条、动漫 10条、游戏 37条——每日精选资讯速览。",
+  "date": "2026-12-21",
+  "quote": "「In India, astrology apps have overtaken dating app」等AI 46条、动漫 10条、游戏 36条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’、Is Anthropic restricti…",
+      "summary": "In India, astrology apps have overtaken dating apps, with a boost from AI、‘Dune’ director says ‘there’s no AI in the …",
       "items": [
+        {
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "source": "TechCrunch",
+          "date": "12-21",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+        },
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "source": "TechCrunch",
+          "date": "12-20",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+        },
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "source": "TechCrunch",
+          "date": "12-20",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+        },
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "source": "TechCrunch",
+          "date": "12-20",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+        },
         {
           "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
           "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
@@ -49,34 +77,6 @@
           "source": "TechCrunch",
           "date": "12-18",
           "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-        },
-        {
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-          "source": "TechCrunch",
-          "date": "12-18",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-        },
-        {
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-          "source": "TechCrunch",
-          "date": "12-18",
-          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-        },
-        {
-          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-          "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-          "source": "TechCrunch",
-          "date": "12-17",
-          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-        },
-        {
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-          "source": "TechCrunch",
-          "date": "12-17",
-          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
         }
       ]
     },
@@ -84,8 +84,43 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027、'Haikyuu!…",
+      "summary": "'Sudachi no Maoujou' Reveals Additional Cast、'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for Augu…",
       "items": [
+        {
+          "title": "'Sudachi no Maoujou' Reveals Additional Cast",
+          "summary": "The official website for the television anime adaptation of Makoto Morishita&#039;s Sudachi no Maoujou (The Fledgling Demon Lord&#039;s Starter Shop) manga revealed additional cast members on Monday. ",
+          "source": "MyAnimeList",
+          "date": "12-21",
+          "url": "https://myanimelist.net/news/75076478?_location=rss"
+        },
+        {
+          "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
+          "summary": "The One Piece Jump Super Stage at Jump Festa 2027 revealed the main staff, a teaser visual (pictured), and a teaser trailer for the upcoming movie One Piece Film: God Valley on Sunday. The new anime m",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75073792?_location=rss"
+        },
+        {
+          "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+          "summary": "Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday. Takaki serialized the action supernatural manga in Jump SQ. from December 201",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75073547?_location=rss"
+        },
+        {
+          "title": "'Tank Chair' Gets Second Season in 2027",
+          "summary": "The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production. The official site also revealed an announcement visual (pictured) and promo. The se",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75073450?_location=rss"
+        },
+        {
+          "title": "Manga 'Egao no Taenai Shokuba desu.', 'Amayo no Tsuki' Enter Hiatus",
+          "summary": "The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka&#039;s Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced tha",
+          "source": "MyAnimeList",
+          "date": "12-20",
+          "url": "https://myanimelist.net/news/75072839?_location=rss"
+        },
         {
           "title": "'Dark Gathering: Kyoto - Shiigyaku Kikyou-hen' Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
           "summary": "The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday. The new season, subtitled Kyoto - Shiigyaku Kikyou-hen (Kyoto Operation Bellfl",
@@ -120,41 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-20",
           "url": "https://myanimelist.net/news/75072040?_location=rss"
-        },
-        {
-          "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
-          "summary": "The Jump Studio special stage commemorating the 20th anniversary of the Katekyou Hitman Reborn! (Reborn!) anime series announced a new anime project for Akira Amano&#039;s action comedy manga on Sunda",
-          "source": "MyAnimeList",
-          "date": "12-20",
-          "url": "https://myanimelist.net/news/75072027?_location=rss"
-        },
-        {
-          "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-          "summary": "The official website for the television anime adaptation of Tsukasa Unohana&#039;s Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a tease",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75069736?_location=rss"
-        },
-        {
-          "title": "Fifth 'Boku no Hero Academia' Anime Movie Announced",
-          "summary": "The Boku no Hero Academia (My Hero Academia) Jump Super Stage at Jump Festa 2027 announced the fifth anime movie on Saturday, revealing the main staff and an announcement promotional video. Staff Dire",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75069606?_location=rss"
-        },
-        {
-          "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
-          "summary": "The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in Oc",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75069587?_location=rss"
-        },
-        {
-          "title": "'Nue no Onmyouji' Reveals Additional Cast Pair, Teaser Promo",
-          "summary": "The Nue no Onmyouji (Nue&#039;s Exorcist) presentation at Jump Festa 2027&#039;s Jump Studio stage revealed an additional cast pair and a teaser promotional video on Saturday. The anime series adaptin",
-          "source": "MyAnimeList",
-          "date": "12-19",
-          "url": "https://myanimelist.net/news/75069499?_location=rss"
         }
       ]
     },
