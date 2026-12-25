@@ -1,13 +1,34 @@
 {
-  "date": "2026-12-24",
-  "quote": "「Sam Altman proposes a new federal agency, says AI 」等AI 36条、动漫 10条、游戏 30条——每日精选资讯速览。",
+  "date": "2026-12-25",
+  "quote": "「In defense of OpenAI’s anti-capitalist poet AI age」等AI 42条、动漫 10条、游戏 25条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’、Inside An…",
+      "summary": "In defense of OpenAI’s anti-capitalist poet AI agents、Why tech made us feel insane this year、Popular to-do app Things…",
       "items": [
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "source": "TechCrunch",
+          "date": "12-24",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "source": "TechCrunch",
+          "date": "12-24",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "source": "TechCrunch",
+          "date": "12-24",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        },
         {
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
           "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -56,27 +77,6 @@
           "source": "TechCrunch",
           "date": "12-22",
           "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-        },
-        {
-          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-          "source": "TechCrunch",
-          "date": "12-22",
-          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-        },
-        {
-          "title": "Are we in the middle of the next crypto war?",
-          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp",
-          "source": "TechCrunch",
-          "date": "12-22",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
-        },
-        {
-          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-          "source": "TechCrunch",
-          "date": "12-22",
-          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
         }
       ]
     },
@@ -84,8 +84,15 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "Additional Cast Pair for 'Isekai Munchkin' Announced、'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff,…",
+      "summary": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization、Additional Cast Pair for 'Isekai Munchkin' Announ…",
       "items": [
+        {
+          "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
+          "summary": "The February 2027 issue of monthly Comic Dengeki Daioh &quot;g&quot; magazine published the 60th and final chapter of Hundred Burger&#039;s Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin",
+          "source": "MyAnimeList",
+          "date": "12-25",
+          "url": "https://myanimelist.net/news/75093239?_location=rss"
+        },
         {
           "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
           "summary": "The official website for the television anime adaptation of Yuu Shimizu and Makoto Aogiri&#039;s Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (Otherworldly Munchkin: Let&#039;s Spe",
@@ -148,13 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-22",
           "url": "https://myanimelist.net/news/75081533?_location=rss"
-        },
-        {
-          "title": "'Cheat Fuyo' Sequel Anime in Production",
-          "summary": "The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni &quot;Kyouka Point&quot; wo Fuyo Dekiru shi, Ore no ",
-          "source": "MyAnimeList",
-          "date": "12-22",
-          "url": "https://myanimelist.net/news/75081350?_location=rss"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Epic Is Giving Away A Free Game Per Day Right Now,…",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Zeverland launches in Early Access on February 17,…",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -179,60 +179,60 @@
           "url": "https://store.steampowered.com/news/290724/"
         },
         {
-          "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-          "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at lea",
-          "source": "GameSpot",
-          "date": "06-18",
-          "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/"
+          "title": "Zeverland launches in Early Access on February 17, 2027",
+          "summary": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on &hellip;",
+          "source": "Gematsu",
+          "date": "12-24",
+          "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
         },
         {
-          "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
-          "summary": "While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie. This is the first live-action Nintendo adap",
-          "source": "GameSpot",
-          "date": "12-22",
-          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/"
+          "title": "Famitsu Sales: 12/14/26 – 12/20/26",
+          "summary": "Famitsu has published its estimated physical game software data for Japan for the week of &hellip;",
+          "source": "Gematsu",
+          "date": "12-24",
+          "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26"
         },
         {
-          "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
-          "summary": "A BioShock remake was announced at The Game Awards, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. \n\n\n\nHe told IGN that he's not, though he was asked for ",
-          "source": "GameSpot",
-          "date": "12-21",
-          "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
+          "title": "WonderPaws ‘Pawty Test’ sign-ups now available",
+          "summary": "Publisher Farlight Games and developer Cat Paw Latte have released a new trailer and opened &hellip;",
+          "source": "Gematsu",
+          "date": "12-24",
+          "url": "https://www.gematsu.com/2026/12/wonderpaws-pawty-test-sign-ups-now-available"
         },
         {
-          "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-          "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the gam",
-          "source": "GameSpot",
-          "date": "12-21",
-          "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/"
+          "title": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
+          "summary": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure &hellip;",
+          "source": "Gematsu",
+          "date": "12-23",
+          "url": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots"
         },
         {
-          "title": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
-          "summary": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyo",
-          "source": "GameSpot",
-          "date": "12-21",
-          "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
+          "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
+          "summary": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the &hellip;",
+          "source": "Gematsu",
+          "date": "12-23",
+          "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
         },
         {
-          "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
-          "summary": "The Witcher 4  features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG?\n\n\n\nGame director Sebastian Kalemba told Bloomberg that no, she won't, though ",
-          "source": "GameSpot",
-          "date": "12-21",
-          "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/"
+          "title": "Inazuma Eleven RE delayed to unannounced date",
+          "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its &hellip;",
+          "source": "Gematsu",
+          "date": "12-23",
+          "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
         },
         {
-          "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-          "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience.\n\n\n\nAccording to PSNProfiles (via De",
-          "source": "GameSpot",
-          "date": "12-21",
-          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/"
+          "title": "Console Archives Raiden DX launches December 24",
+          "summary": "Console Archives Raiden DX will launch for PlayStation 5 and Switch 2 on December 24 for &hellip;",
+          "source": "Gematsu",
+          "date": "12-23",
+          "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
         },
         {
-          "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
-          "summary": "Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said  he is using AI for mundane, data-driven tasks li",
-          "source": "GameSpot",
-          "date": "12-21",
-          "url": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/"
+          "title": "Arcade Archives Gaiapolis launches December 24",
+          "summary": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade &hellip;",
+          "source": "Gematsu",
+          "date": "12-23",
+          "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
         }
       ]
     }
