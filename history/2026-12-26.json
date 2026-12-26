@@ -1,13 +1,20 @@
 {
-  "date": "2026-12-25",
-  "quote": "「In defense of OpenAI’s anti-capitalist poet AI age」等AI 42条、动漫 10条、游戏 25条——每日精选资讯速览。",
+  "date": "2026-12-26",
+  "quote": "「2026 was the year AI pace-quitting became a thing」等AI 42条、动漫 10条、游戏 30条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "In defense of OpenAI’s anti-capitalist poet AI agents、Why tech made us feel insane this year、Popular to-do app Things…",
+      "summary": "2026 was the year AI pace-quitting became a thing、In defense of OpenAI’s anti-capitalist poet AI agents、Why tech made…",
       "items": [
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
+          "source": "TechCrunch",
+          "date": "12-25",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
         {
           "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
           "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -70,13 +77,6 @@
           "source": "TechCrunch",
           "date": "12-22",
           "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-        },
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-          "source": "TechCrunch",
-          "date": "12-22",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
         }
       ]
     },
@@ -84,8 +84,22 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization、Additional Cast Pair for 'Isekai Munchkin' Announ…",
+      "summary": "'Hotaru no Yomeiri' Season 2 Announced for 2027、Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volum…",
       "items": [
+        {
+          "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
+          "summary": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main ca",
+          "source": "MyAnimeList",
+          "date": "12-25",
+          "url": "https://myanimelist.net/news/75094328?_location=rss"
+        },
+        {
+          "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
+          "summary": "Yuushi Ukai&#039;s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense nove",
+          "source": "MyAnimeList",
+          "date": "12-25",
+          "url": "https://myanimelist.net/news/75093902?_location=rss"
+        },
         {
           "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
           "summary": "The February 2027 issue of monthly Comic Dengeki Daioh &quot;g&quot; magazine published the 60th and final chapter of Hundred Burger&#039;s Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin",
@@ -141,20 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-23",
           "url": "https://myanimelist.net/news/75083946?_location=rss"
-        },
-        {
-          "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
-          "summary": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile&#039;s My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime a",
-          "source": "MyAnimeList",
-          "date": "12-22",
-          "url": "https://myanimelist.net/news/75081559?_location=rss"
-        },
-        {
-          "title": "'Gensou Suikoden' Reveals Additional Cast Pair [Update 12/23]",
-          "summary": "The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami&#039;s fantasy role-playing game premiered on October 3 and ",
-          "source": "MyAnimeList",
-          "date": "12-22",
-          "url": "https://myanimelist.net/news/75081533?_location=rss"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Zeverland launches in Early Access on February 17,…",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Japanese game creators discuss 2027 ambitions",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -179,6 +179,20 @@
           "url": "https://store.steampowered.com/news/290724/"
         },
         {
+          "title": "Japanese game creators discuss 2027 ambitions",
+          "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. &hellip;",
+          "source": "Gematsu",
+          "date": "12-26",
+          "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+        },
+        {
+          "title": "Sugar Lies for Switch launches April 28, 2027",
+          "summary": "The Switch version of romance visual novel Sugar Lies will launch on April 28, 2027 &hellip;",
+          "source": "Gematsu",
+          "date": "12-25",
+          "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027"
+        },
+        {
           "title": "Zeverland launches in Early Access on February 17, 2027",
           "summary": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on &hellip;",
           "source": "Gematsu",
@@ -186,11 +200,18 @@
           "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
         },
         {
-          "title": "Famitsu Sales: 12/14/26 – 12/20/26",
+          "title": "Famitsu Sales: 12/14/26 – 12/20/26 [Update]",
           "summary": "Famitsu has published its estimated physical game software data for Japan for the week of &hellip;",
           "source": "Gematsu",
           "date": "12-24",
           "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26"
+        },
+        {
+          "title": "Nintendo acquires PUX Corporation",
+          "summary": "Nintendo has entered into a transfer agreement with Morpho for additional shares of of PUX &hellip;",
+          "source": "Gematsu",
+          "date": "12-24",
+          "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation"
         },
         {
           "title": "WonderPaws ‘Pawty Test’ sign-ups now available",
@@ -212,27 +233,6 @@
           "source": "Gematsu",
           "date": "12-23",
           "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
-        },
-        {
-          "title": "Inazuma Eleven RE delayed to unannounced date",
-          "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its &hellip;",
-          "source": "Gematsu",
-          "date": "12-23",
-          "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date"
-        },
-        {
-          "title": "Console Archives Raiden DX launches December 24",
-          "summary": "Console Archives Raiden DX will launch for PlayStation 5 and Switch 2 on December 24 for &hellip;",
-          "source": "Gematsu",
-          "date": "12-23",
-          "url": "https://www.gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24"
-        },
-        {
-          "title": "Arcade Archives Gaiapolis launches December 24",
-          "summary": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade &hellip;",
-          "source": "Gematsu",
-          "date": "12-23",
-          "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24"
         }
       ]
     }
