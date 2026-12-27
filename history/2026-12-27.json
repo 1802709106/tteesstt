@@ -1,13 +1,27 @@
 {
-  "date": "2026-12-26",
-  "quote": "「2026 was the year AI pace-quitting became a thing」等AI 42条、动漫 10条、游戏 30条——每日精选资讯速览。",
+  "date": "2026-12-27",
+  "quote": "「North Korean crypto hacks are reportedly powered b」等AI 34条、动漫 10条、游戏 25条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "2026 was the year AI pace-quitting became a thing、In defense of OpenAI’s anti-capitalist poet AI agents、Why tech made…",
+      "summary": "North Korean crypto hacks are reportedly powered by AI and social engineering、Study finds AI chatbots abandon safe me…",
       "items": [
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+          "source": "TechCrunch",
+          "date": "12-26",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "source": "TechCrunch",
+          "date": "12-26",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
         {
           "title": "2026 was the year AI pace-quitting became a thing",
           "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
@@ -63,20 +77,6 @@
           "source": "TechCrunch",
           "date": "12-23",
           "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-        },
-        {
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-          "source": "TechCrunch",
-          "date": "12-22",
-          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-        },
-        {
-          "title": "AI agents are asking questions about their consciousness",
-          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-          "source": "TechCrunch",
-          "date": "12-22",
-          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         }
       ]
     },
@@ -84,8 +84,57 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Hotaru no Yomeiri' Season 2 Announced for 2027、Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volum…",
+      "summary": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere、'Ao no Hako' Season 3 Announced、Hor…",
       "items": [
+        {
+          "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
+          "summary": "The official website for the television anime adaptation of Akira Kazugai&#039;s Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anim",
+          "source": "MyAnimeList",
+          "date": "12-27",
+          "url": "https://myanimelist.net/news/75101074?_location=rss"
+        },
+        {
+          "title": "'Ao no Hako' Season 3 Announced",
+          "summary": "The 12th and final episode of Ao no Hako Season 2 (Blue Box Season 2) ended with an announcement of a third season on Sunday. The website also revealed additional cast pair and announcement visual (pi",
+          "source": "MyAnimeList",
+          "date": "12-27",
+          "url": "https://myanimelist.net/news/75100974?_location=rss"
+        },
+        {
+          "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+          "summary": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino&#039;s daughter, Naoko Hoshino, announced his death on a statement, writing, &quot;He ha",
+          "source": "MyAnimeList",
+          "date": "12-26",
+          "url": "https://myanimelist.net/news/75097842?_location=rss"
+        },
+        {
+          "title": "'Black Clover' Final Season in Production",
+          "summary": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visua",
+          "source": "MyAnimeList",
+          "date": "12-26",
+          "url": "https://myanimelist.net/news/75097560?_location=rss"
+        },
+        {
+          "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
+          "summary": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produ",
+          "source": "MyAnimeList",
+          "date": "12-26",
+          "url": "https://myanimelist.net/news/75097229?_location=rss"
+        },
+        {
+          "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
+          "summary": "The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya&#039;s Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration",
+          "source": "MyAnimeList",
+          "date": "12-26",
+          "url": "https://myanimelist.net/news/75097208?_location=rss"
+        },
+        {
+          "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
+          "summary": "The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime o",
+          "source": "MyAnimeList",
+          "date": "12-26",
+          "url": "https://myanimelist.net/news/75097102?_location=rss"
+        },
         {
           "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
           "summary": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main ca",
@@ -106,55 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-25",
           "url": "https://myanimelist.net/news/75093239?_location=rss"
-        },
-        {
-          "title": "Additional Cast Pair for 'Isekai Munchkin' Announced",
-          "summary": "The official website for the television anime adaptation of Yuu Shimizu and Makoto Aogiri&#039;s Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku (Otherworldly Munchkin: Let&#039;s Spe",
-          "source": "MyAnimeList",
-          "date": "12-24",
-          "url": "https://myanimelist.net/news/75089974?_location=rss"
-        },
-        {
-          "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
-          "summary": "The official website of the Ma no Mono-tachi wa Kuwadateru (The Demons Are Planning Something Good!) television anime revealed additional cast, staff, and a teaser promotional video on Thursday. The a",
-          "source": "MyAnimeList",
-          "date": "12-24",
-          "url": "https://myanimelist.net/news/75089757?_location=rss"
-        },
-        {
-          "title": "'Gattai-shin Series' Announces Second Installment for 2027",
-          "summary": "Good Smile Company announced on Thursday that the second installment of its original mecha anime project, Gattai-shin Series (The God of Combined Series), is scheduled to premiere in 2027. The Gattai-",
-          "source": "MyAnimeList",
-          "date": "12-23",
-          "url": "https://myanimelist.net/news/75087665?_location=rss"
-        },
-        {
-          "title": "'Kikansha no Mahou wa Tokubetsu desu' Third Season in Production",
-          "summary": "The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner&#039;s Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website",
-          "source": "MyAnimeList",
-          "date": "12-23",
-          "url": "https://myanimelist.net/news/75086311?_location=rss"
-        },
-        {
-          "title": "'Tensei shitara Ken deshita' Third Season in Production",
-          "summary": "Production company Nikkatsu announced a third season for the Tensei shitara Ken deshita (Reincarnated as a Sword) anime series on Thursday, revealing an announcement commercial and a commemorative ill",
-          "source": "MyAnimeList",
-          "date": "12-23",
-          "url": "https://myanimelist.net/news/75084686?_location=rss"
-        },
-        {
-          "title": "Manga 'Shikanoko Nokonoko Koshitantan' Ends in Next Chapter",
-          "summary": "The official X account for the manga author Oshioshio announced on Wednesday that the Shikanoko Nokonoko Koshitantan (My Deer Friend Nokotan) manga will end with its next chapter. The 64th and final c",
-          "source": "MyAnimeList",
-          "date": "12-23",
-          "url": "https://myanimelist.net/news/75084865?_location=rss"
-        },
-        {
-          "title": "New 'Ikkitousen' Anime 'Archetype Advent' Announced for 2027",
-          "summary": "The official website of the Ikkitousen (Ikki Tousen: Battle Vixens) franchise announced a new anime titled Ikkitousen: Archetype Advent on Wednesday, revealing the main cast, staff, a teaser visual (p",
-          "source": "MyAnimeList",
-          "date": "12-23",
-          "url": "https://myanimelist.net/news/75083946?_location=rss"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Japanese game creators discuss 2027 ambitions",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Entergram announces Even the Student Council Has I…",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -177,6 +177,13 @@
           "source": "Steam",
           "date": "11-04",
           "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
+          "summary": "Entergram has announced a console game based on the anime series Even the Student Council &hellip;",
+          "source": "Gematsu",
+          "date": "12-26",
+          "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles"
         },
         {
           "title": "Japanese game creators discuss 2027 ambitions",
@@ -226,13 +233,6 @@
           "source": "Gematsu",
           "date": "12-23",
           "url": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots"
-        },
-        {
-          "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
-          "summary": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the &hellip;",
-          "source": "Gematsu",
-          "date": "12-23",
-          "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced"
         }
       ]
     }
