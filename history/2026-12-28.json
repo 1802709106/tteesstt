@@ -1,13 +1,34 @@
 {
-  "date": "2026-12-27",
-  "quote": "「North Korean crypto hacks are reportedly powered b」等AI 34条、动漫 10条、游戏 25条——每日精选资讯速览。",
+  "date": "2026-12-28",
+  "quote": "「Trump warns Republicans that chip export bill woul」等AI 35条、动漫 10条、游戏 30条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "North Korean crypto hacks are reportedly powered by AI and social engineering、Study finds AI chatbots abandon safe me…",
+      "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’、Google says it’s adding guardr…",
       "items": [
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "source": "TechCrunch",
+          "date": "12-27",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "source": "TechCrunch",
+          "date": "12-27",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "source": "TechCrunch",
+          "date": "12-27",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
         {
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
           "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
@@ -56,27 +77,6 @@
           "source": "TechCrunch",
           "date": "12-23",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        },
-        {
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
-          "source": "TechCrunch",
-          "date": "12-23",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-        },
-        {
-          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-          "source": "TechCrunch",
-          "date": "12-23",
-          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-        },
-        {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-          "source": "TechCrunch",
-          "date": "12-23",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
         }
       ]
     },
@@ -84,8 +84,36 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere、'Ao no Hako' Season 3 Announced、Hor…",
+      "summary": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere、Light Novel 'Nigashita Sakana wa Ookika…",
       "items": [
+        {
+          "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
+          "summary": "Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video",
+          "source": "MyAnimeList",
+          "date": "12-28",
+          "url": "https://myanimelist.net/news/75105070?_location=rss"
+        },
+        {
+          "title": "Light Novel 'Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken' Concludes with 8th Volume",
+          "summary": "The official X account for author Mayo Momoyo announced on Thursday that the Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken (Always a Catch!) light novel series will end with its",
+          "source": "MyAnimeList",
+          "date": "12-27",
+          "url": "https://myanimelist.net/news/75102017?_location=rss"
+        },
+        {
+          "title": "'Hataraku Maou-sama!' Author Begins New Light Novel",
+          "summary": "Publishing company Kadokawa announced on November 5 that Satoshi Wagahara, author of the Hataraku Maou-sama! (The Devil Is a Part-Timer!) light novel, will launch a new light novel titled Maigo-senpai",
+          "source": "MyAnimeList",
+          "date": "12-27",
+          "url": "https://myanimelist.net/news/75101568?_location=rss"
+        },
+        {
+          "title": "Additional Cast for 'Spirit Circle' Announced",
+          "summary": "The official website for the television anime adaptation of Satoshi Mizukami&#039;s Spirit Circle manga announced additional cast on Sunday. The anime premiered with its first seven episodes airing co",
+          "source": "MyAnimeList",
+          "date": "12-27",
+          "url": "https://myanimelist.net/news/75101386?_location=rss"
+        },
         {
           "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
           "summary": "The official website for the television anime adaptation of Akira Kazugai&#039;s Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anim",
@@ -127,34 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-26",
           "url": "https://myanimelist.net/news/75097208?_location=rss"
-        },
-        {
-          "title": "'Kidou Senshi Gundam RG: XARX-ZERO' Reveals Additional Cast, Second Promo",
-          "summary": "The Gunchan Year-End Special 2026 livestream event revealed additional cast and second promotional video for the Kidou Senshi Gundam RG: XARX-ZERO (Mobile Suit Gundam RG: XARX-ZERO) television anime o",
-          "source": "MyAnimeList",
-          "date": "12-26",
-          "url": "https://myanimelist.net/news/75097102?_location=rss"
-        },
-        {
-          "title": "'Hotaru no Yomeiri' Season 2 Announced for 2027",
-          "summary": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main ca",
-          "source": "MyAnimeList",
-          "date": "12-25",
-          "url": "https://myanimelist.net/news/75094328?_location=rss"
-        },
-        {
-          "title": "Light Novel 'Shibou Yuugi de Meshi wo Kuu.' Concludes with 11th Volume",
-          "summary": "Yuushi Ukai&#039;s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense nove",
-          "source": "MyAnimeList",
-          "date": "12-25",
-          "url": "https://myanimelist.net/news/75093902?_location=rss"
-        },
-        {
-          "title": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
-          "summary": "The February 2027 issue of monthly Comic Dengeki Daioh &quot;g&quot; magazine published the 60th and final chapter of Hundred Burger&#039;s Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin",
-          "source": "MyAnimeList",
-          "date": "12-25",
-          "url": "https://myanimelist.net/news/75093239?_location=rss"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Entergram announces Even the Student Council Has I…",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Bringer ‘Mobile Tech Alpha’ for Android set for Ja…",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -177,6 +177,20 @@
           "source": "Steam",
           "date": "11-04",
           "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
+          "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha, &hellip;",
+          "source": "Gematsu",
+          "date": "12-27",
+          "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+        },
+        {
+          "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
+          "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark &hellip;",
+          "source": "Gematsu",
+          "date": "12-27",
+          "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
         },
         {
           "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
@@ -219,20 +233,6 @@
           "source": "Gematsu",
           "date": "12-24",
           "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation"
-        },
-        {
-          "title": "WonderPaws ‘Pawty Test’ sign-ups now available",
-          "summary": "Publisher Farlight Games and developer Cat Paw Latte have released a new trailer and opened &hellip;",
-          "source": "Gematsu",
-          "date": "12-24",
-          "url": "https://www.gematsu.com/2026/12/wonderpaws-pawty-test-sign-ups-now-available"
-        },
-        {
-          "title": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
-          "summary": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure &hellip;",
-          "source": "Gematsu",
-          "date": "12-23",
-          "url": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots"
         }
       ]
     }
