@@ -1,13 +1,34 @@
 {
-  "date": "2026-12-28",
-  "quote": "「Trump warns Republicans that chip export bill woul」等AI 35条、动漫 10条、游戏 30条——每日精选资讯速览。",
+  "date": "2026-12-29",
+  "quote": "「AI’s gift to workers in 2027 could be more securit」等AI 34条、动漫 10条、游戏 35条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’、Google says it’s adding guardr…",
+      "summary": "AI’s gift to workers in 2027 could be more security holes to patch、Can a word-guessing game keep AI under control?、Wh…",
       "items": [
+        {
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "source": "TechCrunch",
+          "date": "12-28",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "source": "TechCrunch",
+          "date": "12-28",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "source": "TechCrunch",
+          "date": "12-28",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        },
         {
           "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
           "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -31,7 +52,7 @@
         },
         {
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+          "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
           "source": "TechCrunch",
           "date": "12-26",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
@@ -56,27 +77,6 @@
           "source": "TechCrunch",
           "date": "12-24",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-        },
-        {
-          "title": "Why tech made us feel insane this year",
-          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-          "source": "TechCrunch",
-          "date": "12-24",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-        },
-        {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-          "source": "TechCrunch",
-          "date": "12-24",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-        },
-        {
-          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-          "source": "TechCrunch",
-          "date": "12-23",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         }
       ]
     },
@@ -84,8 +84,43 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere、Light Novel 'Nigashita Sakana wa Ookika…",
+      "summary": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour、'Gals!' Creator Mihona …",
       "items": [
+        {
+          "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
+          "summary": "The official website for the television anime adaptation of Umikaze Minamino&#039;s Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston:",
+          "source": "MyAnimeList",
+          "date": "12-29",
+          "url": "https://myanimelist.net/news/75108513?_location=rss"
+        },
+        {
+          "title": "'Gals!' Creator Mihona Fujii Begins New Manga in January 2027",
+          "summary": "Manga creator Mihona Fujii announced on her X (formerly Twitter) account that she will begin serializing a new manga, titled Pappara Legal! in the March 2027 issue of Cocohana magazine on January 28, ",
+          "source": "MyAnimeList",
+          "date": "12-28",
+          "url": "https://myanimelist.net/news/75106068?_location=rss"
+        },
+        {
+          "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
+          "summary": "The official X (formerly Twitter) account for the television anime adaptation of Toshiaki Iwashiro&#039;s Psyren manga revealed additional cast on Monday. It also announced that the three episodes of ",
+          "source": "MyAnimeList",
+          "date": "12-28",
+          "url": "https://myanimelist.net/news/75105820?_location=rss"
+        },
+        {
+          "title": "Pop Band fhána Announces Hiatus Following April 2027 Concert",
+          "summary": "Pop band fh&aacute;na has announced that they will suspend their activities following a final live concert on April 7, 2027, at EX Theater Roppongi in Tokyo. The announcement was made on Monday throug",
+          "source": "MyAnimeList",
+          "date": "12-28",
+          "url": "https://myanimelist.net/news/75105760?_location=rss"
+        },
+        {
+          "title": "New 'Gridman' Anime Project Announced",
+          "summary": "The Ultraman&times;Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a c",
+          "source": "MyAnimeList",
+          "date": "12-28",
+          "url": "https://myanimelist.net/news/75105563?_location=rss"
+        },
         {
           "title": "'Ruri Dragon' Reveals Lead Cast, Main Staff, Teaser Promo, Fall 2027 Premiere",
           "summary": "Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional video",
@@ -120,41 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-27",
           "url": "https://myanimelist.net/news/75101074?_location=rss"
-        },
-        {
-          "title": "'Ao no Hako' Season 3 Announced",
-          "summary": "The 12th and final episode of Ao no Hako Season 2 (Blue Box Season 2) ended with an announcement of a third season on Sunday. The website also revealed additional cast pair and announcement visual (pi",
-          "source": "MyAnimeList",
-          "date": "12-27",
-          "url": "https://myanimelist.net/news/75100974?_location=rss"
-        },
-        {
-          "title": "Horror Manga Creator Hideshi Hino Dies at 80",
-          "summary": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino&#039;s daughter, Naoko Hoshino, announced his death on a statement, writing, &quot;He ha",
-          "source": "MyAnimeList",
-          "date": "12-26",
-          "url": "https://myanimelist.net/news/75097842?_location=rss"
-        },
-        {
-          "title": "'Black Clover' Final Season in Production",
-          "summary": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production. The official website also revealed additional cast and a teaser visua",
-          "source": "MyAnimeList",
-          "date": "12-26",
-          "url": "https://myanimelist.net/news/75097560?_location=rss"
-        },
-        {
-          "title": "'Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu' Gets Second Season",
-          "summary": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production. Produ",
-          "source": "MyAnimeList",
-          "date": "12-26",
-          "url": "https://myanimelist.net/news/75097229?_location=rss"
-        },
-        {
-          "title": "Spin-off Manga 'Chou Kaguya Meshi!' Gets Anime Adaptation",
-          "summary": "The Tsukuyomi Kansha-sai: Mecha Uma Pancake Party online event announced that an anime adaptation of Teruya&#039;s Chou Kaguya Meshi! spin-off manga on Saturday, revealing a commemorative illustration",
-          "source": "MyAnimeList",
-          "date": "12-26",
-          "url": "https://myanimelist.net/news/75097208?_location=rss"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、Bringer ‘Mobile Tech Alpha’ for Android set for Ja…",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、The Awakener: Battle Tendency now available for PS5",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -177,6 +177,20 @@
           "source": "Steam",
           "date": "11-04",
           "url": "https://store.steampowered.com/news/290724/"
+        },
+        {
+          "title": "The Awakener: Battle Tendency now available for PS5",
+          "summary": "Hack-and-slash action RPG The Awakener: Battle Tendency is now available for PlayStation 5 via PlayStation &hellip;",
+          "source": "Gematsu",
+          "date": "12-28",
+          "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5"
+        },
+        {
+          "title": "The End of History launches January 11, 2027",
+          "summary": "Medieval sandbox strategy RPG The End of History will leave Early Access and launch for &hellip;",
+          "source": "Gematsu",
+          "date": "12-28",
+          "url": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027"
         },
         {
           "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
@@ -200,7 +214,7 @@
           "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles"
         },
         {
-          "title": "Japanese game creators discuss 2027 ambitions",
+          "title": "Japanese game creators discuss 2027 ambitions [Update]",
           "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. &hellip;",
           "source": "Gematsu",
           "date": "12-26",
@@ -219,20 +233,6 @@
           "source": "Gematsu",
           "date": "12-24",
           "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
-        },
-        {
-          "title": "Famitsu Sales: 12/14/26 – 12/20/26 [Update]",
-          "summary": "Famitsu has published its estimated physical game software data for Japan for the week of &hellip;",
-          "source": "Gematsu",
-          "date": "12-24",
-          "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26"
-        },
-        {
-          "title": "Nintendo acquires PUX Corporation",
-          "summary": "Nintendo has entered into a transfer agreement with Morpho for additional shares of of PUX &hellip;",
-          "source": "Gematsu",
-          "date": "12-24",
-          "url": "https://www.gematsu.com/2026/12/nintendo-acquires-pux-corporation"
         }
       ]
     }
