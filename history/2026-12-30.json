@@ -1,13 +1,41 @@
 {
-  "date": "2026-12-29",
-  "quote": "「AI’s gift to workers in 2027 could be more securit」等AI 34条、动漫 10条、游戏 35条——每日精选资讯速览。",
+  "date": "2026-12-30",
+  "quote": "「Meta has been selling a sunny story about AI, but 」等AI 37条、动漫 10条、游戏 31条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "AI’s gift to workers in 2027 could be more security holes to patch、Can a word-guessing game keep AI under control?、Wh…",
+      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture、We dug…",
       "items": [
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "source": "TechCrunch",
+          "date": "12-30",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "source": "TechCrunch",
+          "date": "12-29",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+        },
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "source": "TechCrunch",
+          "date": "12-29",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place",
+          "source": "TechCrunch",
+          "date": "12-29",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        },
         {
           "title": "AI’s gift to workers in 2027 could be more security holes to patch",
           "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -49,34 +77,6 @@
           "source": "TechCrunch",
           "date": "12-27",
           "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-        },
-        {
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
-          "source": "TechCrunch",
-          "date": "12-26",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-        },
-        {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "source": "TechCrunch",
-          "date": "12-26",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-        },
-        {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
-          "source": "TechCrunch",
-          "date": "12-25",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-        },
-        {
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-          "source": "TechCrunch",
-          "date": "12-24",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
         }
       ]
     },
@@ -84,8 +84,15 @@
       "key": "anime",
       "icon": "🎬",
       "label": "动漫",
-      "summary": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour、'Gals!' Creator Mihona …",
+      "summary": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027、'Kyouran Reijou Nia Liston' Unveils Supportin…",
       "items": [
+        {
+          "title": "'Mou Ippon!' Creator Begins New Manga 'Hoshikuzu Cross' in January 2027",
+          "summary": "Manga creator Yuu Muraoka announced on his official X account on Monday that he will launch a new manga titled Hoshikuzu Cross (Stardust Cross) on MangaONE platform on January 10, 2027. The series wil",
+          "source": "MyAnimeList",
+          "date": "12-29",
+          "url": "https://myanimelist.net/news/75109594?_location=rss"
+        },
         {
           "title": "'Kyouran Reijou Nia Liston' Unveils Supporting Cast, Theme Songs, Third Promo for Second Cour",
           "summary": "The official website for the television anime adaptation of Umikaze Minamino&#039;s Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei naru Musouroku (Nia Liston:",
@@ -148,13 +155,6 @@
           "source": "MyAnimeList",
           "date": "12-27",
           "url": "https://myanimelist.net/news/75101386?_location=rss"
-        },
-        {
-          "title": "'Odoru Sennen Kazoku' Reveals Additional Staff, First Promo, Spring 2027 Premiere",
-          "summary": "The official website for the television anime adaptation of Akira Kazugai&#039;s Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday. The anim",
-          "source": "MyAnimeList",
-          "date": "12-27",
-          "url": "https://myanimelist.net/news/75101074?_location=rss"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、The Awakener: Battle Tendency now available for PS5",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、GTA 6 Players Are Making Maps and Studying Cut Con…",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -179,60 +179,60 @@
           "url": "https://store.steampowered.com/news/290724/"
         },
         {
-          "title": "The Awakener: Battle Tendency now available for PS5",
-          "summary": "Hack-and-slash action RPG The Awakener: Battle Tendency is now available for PlayStation 5 via PlayStation &hellip;",
-          "source": "Gematsu",
-          "date": "12-28",
-          "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5"
+          "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+          "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
+          "source": "IGN",
+          "date": "12-30",
+          "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc"
         },
         {
-          "title": "The End of History launches January 11, 2027",
-          "summary": "Medieval sandbox strategy RPG The End of History will leave Early Access and launch for &hellip;",
-          "source": "Gematsu",
-          "date": "12-28",
-          "url": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027"
+          "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+          "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
+          "source": "IGN",
+          "date": "12-29",
+          "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
         },
         {
-          "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
-          "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha, &hellip;",
-          "source": "Gematsu",
-          "date": "12-27",
-          "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+          "title": "The HyperX OMEN AMD Ryzen 9 8940HX RTX 5070 Gaming Laptop Drops to $1,450 After a $940 Discount",
+          "summary": "More powerful than the Steam Machine.",
+          "source": "IGN",
+          "date": "12-29",
+          "url": "https://www.ign.com/articles/hp-hyperx-omen-rtx-5070-gaming-laptop-deal-december-2026"
         },
         {
-          "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
-          "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark &hellip;",
-          "source": "Gematsu",
-          "date": "12-27",
-          "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+          "title": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+          "summary": "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod.",
+          "source": "IGN",
+          "date": "12-29",
+          "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down"
         },
         {
-          "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
-          "summary": "Entergram has announced a console game based on the anime series Even the Student Council &hellip;",
-          "source": "Gematsu",
-          "date": "12-26",
-          "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles"
+          "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
+          "summary": "A beloved indie game known as Marbles on Stream is getting slammed for using AI, but its creator is doubling down.",
+          "source": "IGN",
+          "date": "12-29",
+          "url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash"
         },
         {
-          "title": "Japanese game creators discuss 2027 ambitions [Update]",
-          "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. &hellip;",
-          "source": "Gematsu",
-          "date": "12-26",
-          "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+          "title": "Today’s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector’s Commander Decks",
+          "summary": "Check out other discounts on a gaming headset, a $100 PlayStation Gift Card, adjustable dumbbells, and more.",
+          "source": "IGN",
+          "date": "12-29",
+          "url": "https://www.ign.com/articles/best-deals-for-december-29-2026"
         },
         {
-          "title": "Sugar Lies for Switch launches April 28, 2027",
-          "summary": "The Switch version of romance visual novel Sugar Lies will launch on April 28, 2027 &hellip;",
-          "source": "Gematsu",
-          "date": "12-25",
-          "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027"
+          "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
+          "summary": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
+          "source": "IGN",
+          "date": "12-29",
+          "url": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
         },
         {
-          "title": "Zeverland launches in Early Access on February 17, 2027",
-          "summary": "Zombie survival sandbox game Zeverland will launch in Early Access for PC via Steam on &hellip;",
+          "title": "StarToU ‘Stargazer Test’ begins January 11, 2027",
+          "summary": "The &#8220;Stargazer Test&#8221; for story-rich 3D mobile idol management and rhythm game StarToU will begin &hellip;",
           "source": "Gematsu",
-          "date": "12-24",
-          "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027"
+          "date": "12-30",
+          "url": "https://www.gematsu.com/2026/12/startou-stargazer-test-begins-january-11-2027"
         }
       ]
     }
