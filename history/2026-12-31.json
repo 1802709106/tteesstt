@@ -1,13 +1,20 @@
 {
-  "date": "2026-12-30",
-  "quote": "「Meta has been selling a sunny story about AI, but 」等AI 37条、动漫 10条、游戏 31条——每日精选资讯速览。",
+  "date": "2026-12-31",
+  "quote": "「How to get the AI pop-ups in your Google Docs to g」等AI 34条、动漫 10条、游戏 29条——每日精选资讯速览。",
   "sections": [
     {
       "key": "ai",
       "icon": "🤖",
       "label": "AI 前沿",
-      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture、We dug…",
+      "summary": "How to get the AI pop-ups in your Google Docs to go away、Meta has been selling a sunny story about AI, but in private…",
       "items": [
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "source": "TechCrunch",
+          "date": "12-30",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        },
         {
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
           "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -70,13 +77,6 @@
           "source": "TechCrunch",
           "date": "12-27",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        },
-        {
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-          "source": "TechCrunch",
-          "date": "12-27",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
         }
       ]
     },
@@ -162,7 +162,7 @@
       "key": "game",
       "icon": "🎮",
       "label": "游戏",
-      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、GTA 6 Players Are Making Maps and Studying Cut Con…",
+      "summary": "Team Fortress 2 Update Released、Now Available on Steam - Domino VR、PlayStation Plus Free Games For January 2027 Revealed",
       "items": [
         {
           "title": "Team Fortress 2 Update Released",
@@ -179,60 +179,60 @@
           "url": "https://store.steampowered.com/news/290724/"
         },
         {
-          "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
-          "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
-          "source": "IGN",
+          "title": "PlayStation Plus Free Games For January 2027 Revealed",
+          "summary": "PlayStation has revealed this month's batch of free games for PlayStation Plus subscribers. All PS Plus members will be able to claim four freebies starting January 5--Ghost of Yotei Legends, Kena: Br",
+          "source": "GameSpot",
           "date": "12-30",
-          "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc"
+          "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
         },
         {
-          "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
-          "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
-          "source": "IGN",
-          "date": "12-29",
-          "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
+          "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+          "summary": "The Epic Games Store continues to give away a free game each week, and this week's offering is another nice find at a price that can't be beat. Every Thursday at 8 AM PT / 11 AM ET, Epic offers at lea",
+          "source": "GameSpot",
+          "date": "06-18",
+          "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/"
         },
         {
-          "title": "The HyperX OMEN AMD Ryzen 9 8940HX RTX 5070 Gaming Laptop Drops to $1,450 After a $940 Discount",
-          "summary": "More powerful than the Steam Machine.",
-          "source": "IGN",
-          "date": "12-29",
-          "url": "https://www.ign.com/articles/hp-hyperx-omen-rtx-5070-gaming-laptop-deal-december-2026"
+          "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+          "summary": "While most people are taking the week off for some festive fun, Nintendo dropped a new Direct themed entirely around its upcoming The Legend of Zelda movie. This is the first live-action Nintendo adap",
+          "source": "GameSpot",
+          "date": "12-22",
+          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/"
         },
         {
-          "title": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
-          "summary": "A dispute in the Mount and Blade community is said to have led Warner Bros. to shut down a popular Game of Thrones mod.",
-          "source": "IGN",
-          "date": "12-29",
-          "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down"
+          "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
+          "summary": "A BioShock remake was announced at The Game Awards, and one of the questions people had was if the franchise's creator, Ken Levine, is involved. \n\n\n\nHe told IGN that he's not, though he was asked for ",
+          "source": "GameSpot",
+          "date": "12-21",
+          "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/"
         },
         {
-          "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
-          "summary": "A beloved indie game known as Marbles on Stream is getting slammed for using AI, but its creator is doubling down.",
-          "source": "IGN",
-          "date": "12-29",
-          "url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash"
+          "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
+          "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the gam",
+          "source": "GameSpot",
+          "date": "12-21",
+          "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/"
         },
         {
-          "title": "Today’s Top Deals: Apple Watch Series 12, Thrustmaster T248 X Racing Wheel, and MTG x Marvel Collector’s Commander Decks",
-          "summary": "Check out other discounts on a gaming headset, a $100 PlayStation Gift Card, adjustable dumbbells, and more.",
-          "source": "IGN",
-          "date": "12-29",
-          "url": "https://www.ign.com/articles/best-deals-for-december-29-2026"
+          "title": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
+          "summary": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyo",
+          "source": "GameSpot",
+          "date": "12-21",
+          "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/"
         },
         {
-          "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
-          "summary": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
-          "source": "IGN",
-          "date": "12-29",
-          "url": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation"
+          "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
+          "summary": "The Witcher 4  features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG?\n\n\n\nGame director Sebastian Kalemba told Bloomberg that no, she won't, though ",
+          "source": "GameSpot",
+          "date": "12-21",
+          "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/"
         },
         {
-          "title": "StarToU ‘Stargazer Test’ begins January 11, 2027",
-          "summary": "The &#8220;Stargazer Test&#8221; for story-rich 3D mobile idol management and rhythm game StarToU will begin &hellip;",
-          "source": "Gematsu",
-          "date": "12-30",
-          "url": "https://www.gematsu.com/2026/12/startou-stargazer-test-begins-january-11-2027"
+          "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+          "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience.\n\n\n\nAccording to PSNProfiles (via De",
+          "source": "GameSpot",
+          "date": "12-21",
+          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/"
         }
       ]
     }
